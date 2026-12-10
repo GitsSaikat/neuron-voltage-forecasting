@@ -1,0 +1,10 @@
+numpy>=2.1
+scipy
+pandas
+torch>=2.0
+scikit-learn
+matplotlib
+h5py
+ipython
+# optional, NB1 simulator cross-check only:
+# brian2

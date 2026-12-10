@@ -1,0 +1,3749 @@
+{
+ "fs_hz": 10000.0,
+ "pre_ms": 100.0,
+ "dur_ms": 1150.0,
+ "source": "Allen Cell Types Database, long square sweeps Resampled causally: each 0.1 ms tick takes the latest raw sample at or before it.",
+ "traces": [
+  {
+   "specimen_id": 313860745,
+   "line": "Rorb-IRES2-Cre",
+   "dendrite": "spiny",
+   "phenotype": "Rorb",
+   "area": "VISp5",
+   "layer": "5",
+   "amp": 60,
+   "split": "train",
+   "rate_in": 200000.0,
+   "onset": 1000,
+   "n_spikes_1s": 2
+  },
+  {
+   "specimen_id": 313860745,
+   "line": "Rorb-IRES2-Cre",
+   "dendrite": "spiny",
+   "phenotype": "Rorb",
+   "area": "VISp5",
+   "layer": "5",
+   "amp": 110,
+   "split": "train",
+   "rate_in": 200000.0,
+   "onset": 1000,
+   "n_spikes_1s": 15
+  },
+  {
+   "specimen_id": 313860745,
+   "line": "Rorb-IRES2-Cre",
+   "dendrite": "spiny",
+   "phenotype": "Rorb",
+   "area": "VISp5",
+   "layer": "5",
+   "amp": 150,
+   "split": "train",
+   "rate_in": 200000.0,
+   "onset": 1000,
+   "n_spikes_1s": 23
+  },
+  {
+   "specimen_id": 313860745,
+   "line": "Rorb-IRES2-Cre",
+   "dendrite": "spiny",
+   "phenotype": "Rorb",
+   "area": "VISp5",
+   "layer": "5",
+   "amp": 170,
+   "split": "train",
+   "rate_in": 200000.0,
+   "onset": 1000,
+   "n_spikes_1s": 26
+  },
+  {
+   "specimen_id": 313860745,
+   "line": "Rorb-IRES2-Cre",
+   "dendrite": "spiny",
+   "phenotype": "Rorb",
+   "area": "VISp5",
+   "layer": "5",
+   "amp": 50,
+   "split": "train",
+   "rate_in": 200000.0,
+   "onset": 1000,
+   "n_spikes_1s": 0
+  },
+  {
+   "specimen_id": 313860745,
+   "line": "Rorb-IRES2-Cre",
+   "dendrite": "spiny",
+   "phenotype": "Rorb",
+   "area": "VISp5",
+   "layer": "5",
+   "amp": 90,
+   "split": "val",
+   "rate_in": 200000.0,
+   "onset": 1000,
+   "n_spikes_1s": 11
+  },
+  {
+   "specimen_id": 313860745,
+   "line": "Rorb-IRES2-Cre",
+   "dendrite": "spiny",
+   "phenotype": "Rorb",
+   "area": "VISp5",
+   "layer": "5",
+   "amp": 70,
+   "split": "test_interp",
+   "rate_in": 200000.0,
+   "onset": 1000,
+   "n_spikes_1s": 7
+  },
+  {
+   "specimen_id": 313860745,
+   "line": "Rorb-IRES2-Cre",
+   "dendrite": "spiny",
+   "phenotype": "Rorb",
+   "area": "VISp5",
+   "layer": "5",
+   "amp": 130,
+   "split": "test_interp",
+   "rate_in": 200000.0,
+   "onset": 1000,
+   "n_spikes_1s": 19
+  },
+  {
+   "specimen_id": 313860745,
+   "line": "Rorb-IRES2-Cre",
+   "dendrite": "spiny",
+   "phenotype": "Rorb",
+   "area": "VISp5",
+   "layer": "5",
+   "amp": 190,
+   "split": "test_interp",
+   "rate_in": 200000.0,
+   "onset": 1000,
+   "n_spikes_1s": 28
+  },
+  {
+   "specimen_id": 313860745,
+   "line": "Rorb-IRES2-Cre",
+   "dendrite": "spiny",
+   "phenotype": "Rorb",
+   "area": "VISp5",
+   "layer": "5",
+   "amp": 210,
+   "split": "test_extrap",
+   "rate_in": 200000.0,
+   "onset": 1000,
+   "n_spikes_1s": 30
+  },
+  {
+   "specimen_id": 314529406,
+   "line": "Rorb-IRES2-Cre",
+   "dendrite": "spiny",
+   "phenotype": "Rorb",
+   "area": "VISp4",
+   "layer": "4",
+   "amp": 50,
+   "split": "train",
+   "rate_in": 200000.0,
+   "onset": 1000,
+   "n_spikes_1s": 4
+  },
+  {
+   "specimen_id": 314529406,
+   "line": "Rorb-IRES2-Cre",
+   "dendrite": "spiny",
+   "phenotype": "Rorb",
+   "area": "VISp4",
+   "layer": "4",
+   "amp": 90,
+   "split": "train",
+   "rate_in": 200000.0,
+   "onset": 1000,
+   "n_spikes_1s": 15
+  },
+  {
+   "specimen_id": 314529406,
+   "line": "Rorb-IRES2-Cre",
+   "dendrite": "spiny",
+   "phenotype": "Rorb",
+   "area": "VISp4",
+   "layer": "4",
+   "amp": 130,
+   "split": "train",
+   "rate_in": 200000.0,
+   "onset": 1000,
+   "n_spikes_1s": 24
+  },
+  {
+   "specimen_id": 314529406,
+   "line": "Rorb-IRES2-Cre",
+   "dendrite": "spiny",
+   "phenotype": "Rorb",
+   "area": "VISp4",
+   "layer": "4",
+   "amp": 150,
+   "split": "train",
+   "rate_in": 200000.0,
+   "onset": 1000,
+   "n_spikes_1s": 27
+  },
+  {
+   "specimen_id": 314529406,
+   "line": "Rorb-IRES2-Cre",
+   "dendrite": "spiny",
+   "phenotype": "Rorb",
+   "area": "VISp4",
+   "layer": "4",
+   "amp": 40,
+   "split": "train",
+   "rate_in": 200000.0,
+   "onset": 1000,
+   "n_spikes_1s": 0
+  },
+  {
+   "specimen_id": 314529406,
+   "line": "Rorb-IRES2-Cre",
+   "dendrite": "spiny",
+   "phenotype": "Rorb",
+   "area": "VISp4",
+   "layer": "4",
+   "amp": 80,
+   "split": "val",
+   "rate_in": 200000.0,
+   "onset": 1000,
+   "n_spikes_1s": 1
+  },
+  {
+   "specimen_id": 314529406,
+   "line": "Rorb-IRES2-Cre",
+   "dendrite": "spiny",
+   "phenotype": "Rorb",
+   "area": "VISp4",
+   "layer": "4",
+   "amp": 70,
+   "split": "test_interp",
+   "rate_in": 200000.0,
+   "onset": 1000,
+   "n_spikes_1s": 8
+  },
+  {
+   "specimen_id": 314529406,
+   "line": "Rorb-IRES2-Cre",
+   "dendrite": "spiny",
+   "phenotype": "Rorb",
+   "area": "VISp4",
+   "layer": "4",
+   "amp": 110,
+   "split": "test_interp",
+   "rate_in": 200000.0,
+   "onset": 1000,
+   "n_spikes_1s": 20
+  },
+  {
+   "specimen_id": 314529406,
+   "line": "Rorb-IRES2-Cre",
+   "dendrite": "spiny",
+   "phenotype": "Rorb",
+   "area": "VISp4",
+   "layer": "4",
+   "amp": 170,
+   "split": "test_interp",
+   "rate_in": 200000.0,
+   "onset": 1000,
+   "n_spikes_1s": 29
+  },
+  {
+   "specimen_id": 314529406,
+   "line": "Rorb-IRES2-Cre",
+   "dendrite": "spiny",
+   "phenotype": "Rorb",
+   "area": "VISp4",
+   "layer": "4",
+   "amp": 190,
+   "split": "test_extrap",
+   "rate_in": 200000.0,
+   "onset": 1000,
+   "n_spikes_1s": 31
+  },
+  {
+   "specimen_id": 313861794,
+   "line": "Scnn1a-Tg3-Cre",
+   "dendrite": "spiny",
+   "phenotype": "Scnn1a",
+   "area": "VISl4",
+   "layer": "4",
+   "amp": 110,
+   "split": "train",
+   "rate_in": 200000.0,
+   "onset": 1000,
+   "n_spikes_1s": 1
+  },
+  {
+   "specimen_id": 313861794,
+   "line": "Scnn1a-Tg3-Cre",
+   "dendrite": "spiny",
+   "phenotype": "Scnn1a",
+   "area": "VISl4",
+   "layer": "4",
+   "amp": 170,
+   "split": "train",
+   "rate_in": 200000.0,
+   "onset": 1000,
+   "n_spikes_1s": 5
+  },
+  {
+   "specimen_id": 313861794,
+   "line": "Scnn1a-Tg3-Cre",
+   "dendrite": "spiny",
+   "phenotype": "Scnn1a",
+   "area": "VISl4",
+   "layer": "4",
+   "amp": 210,
+   "split": "train",
+   "rate_in": 200000.0,
+   "onset": 1000,
+   "n_spikes_1s": 10
+  },
+  {
+   "specimen_id": 313861794,
+   "line": "Scnn1a-Tg3-Cre",
+   "dendrite": "spiny",
+   "phenotype": "Scnn1a",
+   "area": "VISl4",
+   "layer": "4",
+   "amp": 230,
+   "split": "train",
+   "rate_in": 200000.0,
+   "onset": 1000,
+   "n_spikes_1s": 11
+  },
+  {
+   "specimen_id": 313861794,
+   "line": "Scnn1a-Tg3-Cre",
+   "dendrite": "spiny",
+   "phenotype": "Scnn1a",
+   "area": "VISl4",
+   "layer": "4",
+   "amp": 90,
+   "split": "train",
+   "rate_in": 200000.0,
+   "onset": 1000,
+   "n_spikes_1s": 0
+  },
+  {
+   "specimen_id": 313861794,
+   "line": "Scnn1a-Tg3-Cre",
+   "dendrite": "spiny",
+   "phenotype": "Scnn1a",
+   "area": "VISl4",
+   "layer": "4",
+   "amp": 150,
+   "split": "val",
+   "rate_in": 200000.0,
+   "onset": 1000,
+   "n_spikes_1s": 4
+  },
+  {
+   "specimen_id": 313861794,
+   "line": "Scnn1a-Tg3-Cre",
+   "dendrite": "spiny",
+   "phenotype": "Scnn1a",
+   "area": "VISl4",
+   "layer": "4",
+   "amp": 130,
+   "split": "test_interp",
+   "rate_in": 200000.0,
+   "onset": 1000,
+   "n_spikes_1s": 2
+  },
+  {
+   "specimen_id": 313861794,
+   "line": "Scnn1a-Tg3-Cre",
+   "dendrite": "spiny",
+   "phenotype": "Scnn1a",
+   "area": "VISl4",
+   "layer": "4",
+   "amp": 190,
+   "split": "test_interp",
+   "rate_in": 200000.0,
+   "onset": 1000,
+   "n_spikes_1s": 7
+  },
+  {
+   "specimen_id": 313861794,
+   "line": "Scnn1a-Tg3-Cre",
+   "dendrite": "spiny",
+   "phenotype": "Scnn1a",
+   "area": "VISl4",
+   "layer": "4",
+   "amp": 250,
+   "split": "test_extrap",
+   "rate_in": 200000.0,
+   "onset": 1000,
+   "n_spikes_1s": 10
+  },
+  {
+   "specimen_id": 313861828,
+   "line": "Scnn1a-Tg3-Cre",
+   "dendrite": "spiny",
+   "phenotype": "Scnn1a",
+   "area": "VISp4",
+   "layer": "4",
+   "amp": 70,
+   "split": "train",
+   "rate_in": 200000.0,
+   "onset": 1000,
+   "n_spikes_1s": 1
+  },
+  {
+   "specimen_id": 313861828,
+   "line": "Scnn1a-Tg3-Cre",
+   "dendrite": "spiny",
+   "phenotype": "Scnn1a",
+   "area": "VISp4",
+   "layer": "4",
+   "amp": 130,
+   "split": "train",
+   "rate_in": 200000.0,
+   "onset": 1000,
+   "n_spikes_1s": 17
+  },
+  {
+   "specimen_id": 313861828,
+   "line": "Scnn1a-Tg3-Cre",
+   "dendrite": "spiny",
+   "phenotype": "Scnn1a",
+   "area": "VISp4",
+   "layer": "4",
+   "amp": 170,
+   "split": "train",
+   "rate_in": 200000.0,
+   "onset": 1000,
+   "n_spikes_1s": 22
+  },
+  {
+   "specimen_id": 313861828,
+   "line": "Scnn1a-Tg3-Cre",
+   "dendrite": "spiny",
+   "phenotype": "Scnn1a",
+   "area": "VISp4",
+   "layer": "4",
+   "amp": 190,
+   "split": "train",
+   "rate_in": 200000.0,
+   "onset": 1000,
+   "n_spikes_1s": 26
+  },
+  {
+   "specimen_id": 313861828,
+   "line": "Scnn1a-Tg3-Cre",
+   "dendrite": "spiny",
+   "phenotype": "Scnn1a",
+   "area": "VISp4",
+   "layer": "4",
+   "amp": 50,
+   "split": "train",
+   "rate_in": 200000.0,
+   "onset": 1000,
+   "n_spikes_1s": 0
+  },
+  {
+   "specimen_id": 313861828,
+   "line": "Scnn1a-Tg3-Cre",
+   "dendrite": "spiny",
+   "phenotype": "Scnn1a",
+   "area": "VISp4",
+   "layer": "4",
+   "amp": 110,
+   "split": "val",
+   "rate_in": 200000.0,
+   "onset": 1000,
+   "n_spikes_1s": 14
+  },
+  {
+   "specimen_id": 313861828,
+   "line": "Scnn1a-Tg3-Cre",
+   "dendrite": "spiny",
+   "phenotype": "Scnn1a",
+   "area": "VISp4",
+   "layer": "4",
+   "amp": 90,
+   "split": "test_interp",
+   "rate_in": 200000.0,
+   "onset": 1000,
+   "n_spikes_1s": 11
+  },
+  {
+   "specimen_id": 313861828,
+   "line": "Scnn1a-Tg3-Cre",
+   "dendrite": "spiny",
+   "phenotype": "Scnn1a",
+   "area": "VISp4",
+   "layer": "4",
+   "amp": 150,
+   "split": "test_interp",
+   "rate_in": 200000.0,
+   "onset": 1000,
+   "n_spikes_1s": 20
+  },
+  {
+   "specimen_id": 313861828,
+   "line": "Scnn1a-Tg3-Cre",
+   "dendrite": "spiny",
+   "phenotype": "Scnn1a",
+   "area": "VISp4",
+   "layer": "4",
+   "amp": 210,
+   "split": "test_extrap",
+   "rate_in": 200000.0,
+   "onset": 1000,
+   "n_spikes_1s": 29
+  },
+  {
+   "specimen_id": 318733871,
+   "line": "Nr5a1-Cre",
+   "dendrite": "spiny",
+   "phenotype": "Nr5a1",
+   "area": "VISp4",
+   "layer": "4",
+   "amp": 70,
+   "split": "train",
+   "rate_in": 200000.0,
+   "onset": 1000,
+   "n_spikes_1s": 2
+  },
+  {
+   "specimen_id": 318733871,
+   "line": "Nr5a1-Cre",
+   "dendrite": "spiny",
+   "phenotype": "Nr5a1",
+   "area": "VISp4",
+   "layer": "4",
+   "amp": 130,
+   "split": "train",
+   "rate_in": 200000.0,
+   "onset": 1000,
+   "n_spikes_1s": 14
+  },
+  {
+   "specimen_id": 318733871,
+   "line": "Nr5a1-Cre",
+   "dendrite": "spiny",
+   "phenotype": "Nr5a1",
+   "area": "VISp4",
+   "layer": "4",
+   "amp": 170,
+   "split": "train",
+   "rate_in": 200000.0,
+   "onset": 1000,
+   "n_spikes_1s": 21
+  },
+  {
+   "specimen_id": 318733871,
+   "line": "Nr5a1-Cre",
+   "dendrite": "spiny",
+   "phenotype": "Nr5a1",
+   "area": "VISp4",
+   "layer": "4",
+   "amp": 190,
+   "split": "train",
+   "rate_in": 200000.0,
+   "onset": 1000,
+   "n_spikes_1s": 22
+  },
+  {
+   "specimen_id": 318733871,
+   "line": "Nr5a1-Cre",
+   "dendrite": "spiny",
+   "phenotype": "Nr5a1",
+   "area": "VISp4",
+   "layer": "4",
+   "amp": 60,
+   "split": "train",
+   "rate_in": 200000.0,
+   "onset": 1000,
+   "n_spikes_1s": 0
+  },
+  {
+   "specimen_id": 318733871,
+   "line": "Nr5a1-Cre",
+   "dendrite": "spiny",
+   "phenotype": "Nr5a1",
+   "area": "VISp4",
+   "layer": "4",
+   "amp": 110,
+   "split": "val",
+   "rate_in": 200000.0,
+   "onset": 1000,
+   "n_spikes_1s": 10
+  },
+  {
+   "specimen_id": 318733871,
+   "line": "Nr5a1-Cre",
+   "dendrite": "spiny",
+   "phenotype": "Nr5a1",
+   "area": "VISp4",
+   "layer": "4",
+   "amp": 90,
+   "split": "test_interp",
+   "rate_in": 200000.0,
+   "onset": 1000,
+   "n_spikes_1s": 4
+  },
+  {
+   "specimen_id": 318733871,
+   "line": "Nr5a1-Cre",
+   "dendrite": "spiny",
+   "phenotype": "Nr5a1",
+   "area": "VISp4",
+   "layer": "4",
+   "amp": 150,
+   "split": "test_interp",
+   "rate_in": 200000.0,
+   "onset": 1000,
+   "n_spikes_1s": 18
+  },
+  {
+   "specimen_id": 318733871,
+   "line": "Nr5a1-Cre",
+   "dendrite": "spiny",
+   "phenotype": "Nr5a1",
+   "area": "VISp4",
+   "layer": "4",
+   "amp": 210,
+   "split": "test_extrap",
+   "rate_in": 200000.0,
+   "onset": 1000,
+   "n_spikes_1s": 28
+  },
+  {
+   "specimen_id": 318808427,
+   "line": "Nr5a1-Cre",
+   "dendrite": "spiny",
+   "phenotype": "Nr5a1",
+   "area": "VISp2/3",
+   "layer": "2/3",
+   "amp": 130,
+   "split": "train",
+   "rate_in": 200000.0,
+   "onset": 1000,
+   "n_spikes_1s": 1
+  },
+  {
+   "specimen_id": 318808427,
+   "line": "Nr5a1-Cre",
+   "dendrite": "spiny",
+   "phenotype": "Nr5a1",
+   "area": "VISp2/3",
+   "layer": "2/3",
+   "amp": 190,
+   "split": "train",
+   "rate_in": 200000.0,
+   "onset": 1000,
+   "n_spikes_1s": 19
+  },
+  {
+   "specimen_id": 318808427,
+   "line": "Nr5a1-Cre",
+   "dendrite": "spiny",
+   "phenotype": "Nr5a1",
+   "area": "VISp2/3",
+   "layer": "2/3",
+   "amp": 230,
+   "split": "train",
+   "rate_in": 200000.0,
+   "onset": 1000,
+   "n_spikes_1s": 22
+  },
+  {
+   "specimen_id": 318808427,
+   "line": "Nr5a1-Cre",
+   "dendrite": "spiny",
+   "phenotype": "Nr5a1",
+   "area": "VISp2/3",
+   "layer": "2/3",
+   "amp": 250,
+   "split": "train",
+   "rate_in": 200000.0,
+   "onset": 1000,
+   "n_spikes_1s": 27
+  },
+  {
+   "specimen_id": 318808427,
+   "line": "Nr5a1-Cre",
+   "dendrite": "spiny",
+   "phenotype": "Nr5a1",
+   "area": "VISp2/3",
+   "layer": "2/3",
+   "amp": 110,
+   "split": "train",
+   "rate_in": 200000.0,
+   "onset": 1000,
+   "n_spikes_1s": 0
+  },
+  {
+   "specimen_id": 318808427,
+   "line": "Nr5a1-Cre",
+   "dendrite": "spiny",
+   "phenotype": "Nr5a1",
+   "area": "VISp2/3",
+   "layer": "2/3",
+   "amp": 170,
+   "split": "val",
+   "rate_in": 200000.0,
+   "onset": 1000,
+   "n_spikes_1s": 13
+  },
+  {
+   "specimen_id": 318808427,
+   "line": "Nr5a1-Cre",
+   "dendrite": "spiny",
+   "phenotype": "Nr5a1",
+   "area": "VISp2/3",
+   "layer": "2/3",
+   "amp": 150,
+   "split": "test_interp",
+   "rate_in": 200000.0,
+   "onset": 1000,
+   "n_spikes_1s": 8
+  },
+  {
+   "specimen_id": 318808427,
+   "line": "Nr5a1-Cre",
+   "dendrite": "spiny",
+   "phenotype": "Nr5a1",
+   "area": "VISp2/3",
+   "layer": "2/3",
+   "amp": 210,
+   "split": "test_interp",
+   "rate_in": 200000.0,
+   "onset": 1000,
+   "n_spikes_1s": 22
+  },
+  {
+   "specimen_id": 318808427,
+   "line": "Nr5a1-Cre",
+   "dendrite": "spiny",
+   "phenotype": "Nr5a1",
+   "area": "VISp2/3",
+   "layer": "2/3",
+   "amp": 270,
+   "split": "test_extrap",
+   "rate_in": 200000.0,
+   "onset": 1000,
+   "n_spikes_1s": 29
+  },
+  {
+   "specimen_id": 325815086,
+   "line": "Rbp4-Cre_KL100",
+   "dendrite": "spiny",
+   "phenotype": "Rbp4",
+   "area": "VISp4",
+   "layer": "4",
+   "amp": 50,
+   "split": "train",
+   "rate_in": 200000.0,
+   "onset": 1000,
+   "n_spikes_1s": 1
+  },
+  {
+   "specimen_id": 325815086,
+   "line": "Rbp4-Cre_KL100",
+   "dendrite": "spiny",
+   "phenotype": "Rbp4",
+   "area": "VISp4",
+   "layer": "4",
+   "amp": 110,
+   "split": "train",
+   "rate_in": 200000.0,
+   "onset": 1000,
+   "n_spikes_1s": 8
+  },
+  {
+   "specimen_id": 325815086,
+   "line": "Rbp4-Cre_KL100",
+   "dendrite": "spiny",
+   "phenotype": "Rbp4",
+   "area": "VISp4",
+   "layer": "4",
+   "amp": 150,
+   "split": "train",
+   "rate_in": 200000.0,
+   "onset": 1000,
+   "n_spikes_1s": 12
+  },
+  {
+   "specimen_id": 325815086,
+   "line": "Rbp4-Cre_KL100",
+   "dendrite": "spiny",
+   "phenotype": "Rbp4",
+   "area": "VISp4",
+   "layer": "4",
+   "amp": 30,
+   "split": "train",
+   "rate_in": 200000.0,
+   "onset": 1000,
+   "n_spikes_1s": 0
+  },
+  {
+   "specimen_id": 325815086,
+   "line": "Rbp4-Cre_KL100",
+   "dendrite": "spiny",
+   "phenotype": "Rbp4",
+   "area": "VISp4",
+   "layer": "4",
+   "amp": 90,
+   "split": "val",
+   "rate_in": 200000.0,
+   "onset": 1000,
+   "n_spikes_1s": 6
+  },
+  {
+   "specimen_id": 325815086,
+   "line": "Rbp4-Cre_KL100",
+   "dendrite": "spiny",
+   "phenotype": "Rbp4",
+   "area": "VISp4",
+   "layer": "4",
+   "amp": 70,
+   "split": "test_interp",
+   "rate_in": 200000.0,
+   "onset": 1000,
+   "n_spikes_1s": 4
+  },
+  {
+   "specimen_id": 325815086,
+   "line": "Rbp4-Cre_KL100",
+   "dendrite": "spiny",
+   "phenotype": "Rbp4",
+   "area": "VISp4",
+   "layer": "4",
+   "amp": 130,
+   "split": "test_interp",
+   "rate_in": 200000.0,
+   "onset": 1000,
+   "n_spikes_1s": 10
+  },
+  {
+   "specimen_id": 325815086,
+   "line": "Rbp4-Cre_KL100",
+   "dendrite": "spiny",
+   "phenotype": "Rbp4",
+   "area": "VISp4",
+   "layer": "4",
+   "amp": 170,
+   "split": "test_extrap",
+   "rate_in": 200000.0,
+   "onset": 1000,
+   "n_spikes_1s": 14
+  },
+  {
+   "specimen_id": 325853048,
+   "line": "Rbp4-Cre_KL100",
+   "dendrite": "spiny",
+   "phenotype": "Rbp4",
+   "area": "VISp5",
+   "layer": "5",
+   "amp": 90,
+   "split": "train",
+   "rate_in": 200000.0,
+   "onset": 1000,
+   "n_spikes_1s": 4
+  },
+  {
+   "specimen_id": 325853048,
+   "line": "Rbp4-Cre_KL100",
+   "dendrite": "spiny",
+   "phenotype": "Rbp4",
+   "area": "VISp5",
+   "layer": "5",
+   "amp": 130,
+   "split": "train",
+   "rate_in": 200000.0,
+   "onset": 1000,
+   "n_spikes_1s": 10
+  },
+  {
+   "specimen_id": 325853048,
+   "line": "Rbp4-Cre_KL100",
+   "dendrite": "spiny",
+   "phenotype": "Rbp4",
+   "area": "VISp5",
+   "layer": "5",
+   "amp": 170,
+   "split": "train",
+   "rate_in": 200000.0,
+   "onset": 1000,
+   "n_spikes_1s": 15
+  },
+  {
+   "specimen_id": 325853048,
+   "line": "Rbp4-Cre_KL100",
+   "dendrite": "spiny",
+   "phenotype": "Rbp4",
+   "area": "VISp5",
+   "layer": "5",
+   "amp": 190,
+   "split": "train",
+   "rate_in": 200000.0,
+   "onset": 1000,
+   "n_spikes_1s": 17
+  },
+  {
+   "specimen_id": 325853048,
+   "line": "Rbp4-Cre_KL100",
+   "dendrite": "spiny",
+   "phenotype": "Rbp4",
+   "area": "VISp5",
+   "layer": "5",
+   "amp": 80,
+   "split": "train",
+   "rate_in": 200000.0,
+   "onset": 1000,
+   "n_spikes_1s": 0
+  },
+  {
+   "specimen_id": 325853048,
+   "line": "Rbp4-Cre_KL100",
+   "dendrite": "spiny",
+   "phenotype": "Rbp4",
+   "area": "VISp5",
+   "layer": "5",
+   "amp": 110,
+   "split": "val",
+   "rate_in": 200000.0,
+   "onset": 1000,
+   "n_spikes_1s": 7
+  },
+  {
+   "specimen_id": 325853048,
+   "line": "Rbp4-Cre_KL100",
+   "dendrite": "spiny",
+   "phenotype": "Rbp4",
+   "area": "VISp5",
+   "layer": "5",
+   "amp": 100,
+   "split": "test_interp",
+   "rate_in": 200000.0,
+   "onset": 1000,
+   "n_spikes_1s": 1
+  },
+  {
+   "specimen_id": 325853048,
+   "line": "Rbp4-Cre_KL100",
+   "dendrite": "spiny",
+   "phenotype": "Rbp4",
+   "area": "VISp5",
+   "layer": "5",
+   "amp": 150,
+   "split": "test_interp",
+   "rate_in": 200000.0,
+   "onset": 1000,
+   "n_spikes_1s": 13
+  },
+  {
+   "specimen_id": 325853048,
+   "line": "Rbp4-Cre_KL100",
+   "dendrite": "spiny",
+   "phenotype": "Rbp4",
+   "area": "VISp5",
+   "layer": "5",
+   "amp": 210,
+   "split": "test_interp",
+   "rate_in": 200000.0,
+   "onset": 1000,
+   "n_spikes_1s": 18
+  },
+  {
+   "specimen_id": 325853048,
+   "line": "Rbp4-Cre_KL100",
+   "dendrite": "spiny",
+   "phenotype": "Rbp4",
+   "area": "VISp5",
+   "layer": "5",
+   "amp": 230,
+   "split": "test_extrap",
+   "rate_in": 200000.0,
+   "onset": 1000,
+   "n_spikes_1s": 20
+  },
+  {
+   "specimen_id": 313861411,
+   "line": "Pvalb-IRES-Cre",
+   "dendrite": "aspiny",
+   "phenotype": "Pvalb",
+   "area": "VISpm4",
+   "layer": "4",
+   "amp": 160,
+   "split": "train",
+   "rate_in": 200000.0,
+   "onset": 1000,
+   "n_spikes_1s": 26
+  },
+  {
+   "specimen_id": 313861411,
+   "line": "Pvalb-IRES-Cre",
+   "dendrite": "aspiny",
+   "phenotype": "Pvalb",
+   "area": "VISpm4",
+   "layer": "4",
+   "amp": 210,
+   "split": "train",
+   "rate_in": 200000.0,
+   "onset": 1000,
+   "n_spikes_1s": 72
+  },
+  {
+   "specimen_id": 313861411,
+   "line": "Pvalb-IRES-Cre",
+   "dendrite": "aspiny",
+   "phenotype": "Pvalb",
+   "area": "VISpm4",
+   "layer": "4",
+   "amp": 250,
+   "split": "train",
+   "rate_in": 200000.0,
+   "onset": 1000,
+   "n_spikes_1s": 102
+  },
+  {
+   "specimen_id": 313861411,
+   "line": "Pvalb-IRES-Cre",
+   "dendrite": "aspiny",
+   "phenotype": "Pvalb",
+   "area": "VISpm4",
+   "layer": "4",
+   "amp": 270,
+   "split": "train",
+   "rate_in": 200000.0,
+   "onset": 1000,
+   "n_spikes_1s": 114
+  },
+  {
+   "specimen_id": 313861411,
+   "line": "Pvalb-IRES-Cre",
+   "dendrite": "aspiny",
+   "phenotype": "Pvalb",
+   "area": "VISpm4",
+   "layer": "4",
+   "amp": 150,
+   "split": "train",
+   "rate_in": 200000.0,
+   "onset": 1000,
+   "n_spikes_1s": 0
+  },
+  {
+   "specimen_id": 313861411,
+   "line": "Pvalb-IRES-Cre",
+   "dendrite": "aspiny",
+   "phenotype": "Pvalb",
+   "area": "VISpm4",
+   "layer": "4",
+   "amp": 190,
+   "split": "val",
+   "rate_in": 200000.0,
+   "onset": 1000,
+   "n_spikes_1s": 56
+  },
+  {
+   "specimen_id": 313861411,
+   "line": "Pvalb-IRES-Cre",
+   "dendrite": "aspiny",
+   "phenotype": "Pvalb",
+   "area": "VISpm4",
+   "layer": "4",
+   "amp": 170,
+   "split": "test_interp",
+   "rate_in": 200000.0,
+   "onset": 1000,
+   "n_spikes_1s": 20
+  },
+  {
+   "specimen_id": 313861411,
+   "line": "Pvalb-IRES-Cre",
+   "dendrite": "aspiny",
+   "phenotype": "Pvalb",
+   "area": "VISpm4",
+   "layer": "4",
+   "amp": 230,
+   "split": "test_interp",
+   "rate_in": 200000.0,
+   "onset": 1000,
+   "n_spikes_1s": 89
+  },
+  {
+   "specimen_id": 313861411,
+   "line": "Pvalb-IRES-Cre",
+   "dendrite": "aspiny",
+   "phenotype": "Pvalb",
+   "area": "VISpm4",
+   "layer": "4",
+   "amp": 290,
+   "split": "test_interp",
+   "rate_in": 200000.0,
+   "onset": 1000,
+   "n_spikes_1s": 126
+  },
+  {
+   "specimen_id": 313861411,
+   "line": "Pvalb-IRES-Cre",
+   "dendrite": "aspiny",
+   "phenotype": "Pvalb",
+   "area": "VISpm4",
+   "layer": "4",
+   "amp": 310,
+   "split": "test_extrap",
+   "rate_in": 200000.0,
+   "onset": 1000,
+   "n_spikes_1s": 137
+  },
+  {
+   "specimen_id": 313861608,
+   "line": "Pvalb-IRES-Cre",
+   "dendrite": "aspiny",
+   "phenotype": "Pvalb",
+   "area": "VISp5",
+   "layer": "5",
+   "amp": 300,
+   "split": "train",
+   "rate_in": 200000.0,
+   "onset": 1000,
+   "n_spikes_1s": 1
+  },
+  {
+   "specimen_id": 313861608,
+   "line": "Pvalb-IRES-Cre",
+   "dendrite": "aspiny",
+   "phenotype": "Pvalb",
+   "area": "VISp5",
+   "layer": "5",
+   "amp": 350,
+   "split": "train",
+   "rate_in": 200000.0,
+   "onset": 1000,
+   "n_spikes_1s": 47
+  },
+  {
+   "specimen_id": 313861608,
+   "line": "Pvalb-IRES-Cre",
+   "dendrite": "aspiny",
+   "phenotype": "Pvalb",
+   "area": "VISp5",
+   "layer": "5",
+   "amp": 390,
+   "split": "train",
+   "rate_in": 200000.0,
+   "onset": 1000,
+   "n_spikes_1s": 149
+  },
+  {
+   "specimen_id": 313861608,
+   "line": "Pvalb-IRES-Cre",
+   "dendrite": "aspiny",
+   "phenotype": "Pvalb",
+   "area": "VISp5",
+   "layer": "5",
+   "amp": 410,
+   "split": "train",
+   "rate_in": 200000.0,
+   "onset": 1000,
+   "n_spikes_1s": 162
+  },
+  {
+   "specimen_id": 313861608,
+   "line": "Pvalb-IRES-Cre",
+   "dendrite": "aspiny",
+   "phenotype": "Pvalb",
+   "area": "VISp5",
+   "layer": "5",
+   "amp": 290,
+   "split": "train",
+   "rate_in": 200000.0,
+   "onset": 1000,
+   "n_spikes_1s": 0
+  },
+  {
+   "specimen_id": 313861608,
+   "line": "Pvalb-IRES-Cre",
+   "dendrite": "aspiny",
+   "phenotype": "Pvalb",
+   "area": "VISp5",
+   "layer": "5",
+   "amp": 330,
+   "split": "val",
+   "rate_in": 200000.0,
+   "onset": 1000,
+   "n_spikes_1s": 5
+  },
+  {
+   "specimen_id": 313861608,
+   "line": "Pvalb-IRES-Cre",
+   "dendrite": "aspiny",
+   "phenotype": "Pvalb",
+   "area": "VISp5",
+   "layer": "5",
+   "amp": 310,
+   "split": "test_interp",
+   "rate_in": 200000.0,
+   "onset": 1000,
+   "n_spikes_1s": 1
+  },
+  {
+   "specimen_id": 313861608,
+   "line": "Pvalb-IRES-Cre",
+   "dendrite": "aspiny",
+   "phenotype": "Pvalb",
+   "area": "VISp5",
+   "layer": "5",
+   "amp": 370,
+   "split": "test_interp",
+   "rate_in": 200000.0,
+   "onset": 1000,
+   "n_spikes_1s": 121
+  },
+  {
+   "specimen_id": 313861608,
+   "line": "Pvalb-IRES-Cre",
+   "dendrite": "aspiny",
+   "phenotype": "Pvalb",
+   "area": "VISp5",
+   "layer": "5",
+   "amp": 430,
+   "split": "test_interp",
+   "rate_in": 200000.0,
+   "onset": 1000,
+   "n_spikes_1s": 183
+  },
+  {
+   "specimen_id": 313861608,
+   "line": "Pvalb-IRES-Cre",
+   "dendrite": "aspiny",
+   "phenotype": "Pvalb",
+   "area": "VISp5",
+   "layer": "5",
+   "amp": 450,
+   "split": "test_extrap",
+   "rate_in": 200000.0,
+   "onset": 1000,
+   "n_spikes_1s": 198
+  },
+  {
+   "specimen_id": 313862134,
+   "line": "Sst-IRES-Cre",
+   "dendrite": "aspiny",
+   "phenotype": "Sst",
+   "area": "VISp5",
+   "layer": "5",
+   "amp": 110,
+   "split": "train",
+   "rate_in": 200000.0,
+   "onset": 1000,
+   "n_spikes_1s": 1
+  },
+  {
+   "specimen_id": 313862134,
+   "line": "Sst-IRES-Cre",
+   "dendrite": "aspiny",
+   "phenotype": "Sst",
+   "area": "VISp5",
+   "layer": "5",
+   "amp": 170,
+   "split": "train",
+   "rate_in": 200000.0,
+   "onset": 1000,
+   "n_spikes_1s": 67
+  },
+  {
+   "specimen_id": 313862134,
+   "line": "Sst-IRES-Cre",
+   "dendrite": "aspiny",
+   "phenotype": "Sst",
+   "area": "VISp5",
+   "layer": "5",
+   "amp": 210,
+   "split": "train",
+   "rate_in": 200000.0,
+   "onset": 1000,
+   "n_spikes_1s": 90
+  },
+  {
+   "specimen_id": 313862134,
+   "line": "Sst-IRES-Cre",
+   "dendrite": "aspiny",
+   "phenotype": "Sst",
+   "area": "VISp5",
+   "layer": "5",
+   "amp": 230,
+   "split": "train",
+   "rate_in": 200000.0,
+   "onset": 1000,
+   "n_spikes_1s": 98
+  },
+  {
+   "specimen_id": 313862134,
+   "line": "Sst-IRES-Cre",
+   "dendrite": "aspiny",
+   "phenotype": "Sst",
+   "area": "VISp5",
+   "layer": "5",
+   "amp": 100,
+   "split": "train",
+   "rate_in": 200000.0,
+   "onset": 1000,
+   "n_spikes_1s": 0
+  },
+  {
+   "specimen_id": 313862134,
+   "line": "Sst-IRES-Cre",
+   "dendrite": "aspiny",
+   "phenotype": "Sst",
+   "area": "VISp5",
+   "layer": "5",
+   "amp": 150,
+   "split": "val",
+   "rate_in": 200000.0,
+   "onset": 1000,
+   "n_spikes_1s": 55
+  },
+  {
+   "specimen_id": 313862134,
+   "line": "Sst-IRES-Cre",
+   "dendrite": "aspiny",
+   "phenotype": "Sst",
+   "area": "VISp5",
+   "layer": "5",
+   "amp": 130,
+   "split": "test_interp",
+   "rate_in": 200000.0,
+   "onset": 1000,
+   "n_spikes_1s": 39
+  },
+  {
+   "specimen_id": 313862134,
+   "line": "Sst-IRES-Cre",
+   "dendrite": "aspiny",
+   "phenotype": "Sst",
+   "area": "VISp5",
+   "layer": "5",
+   "amp": 190,
+   "split": "test_interp",
+   "rate_in": 200000.0,
+   "onset": 1000,
+   "n_spikes_1s": 79
+  },
+  {
+   "specimen_id": 313862134,
+   "line": "Sst-IRES-Cre",
+   "dendrite": "aspiny",
+   "phenotype": "Sst",
+   "area": "VISp5",
+   "layer": "5",
+   "amp": 250,
+   "split": "test_extrap",
+   "rate_in": 200000.0,
+   "onset": 1000,
+   "n_spikes_1s": 107
+  },
+  {
+   "specimen_id": 313862167,
+   "line": "Sst-IRES-Cre",
+   "dendrite": "aspiny",
+   "phenotype": "Sst",
+   "area": "VISl4",
+   "layer": "4",
+   "amp": 130,
+   "split": "train",
+   "rate_in": 200000.0,
+   "onset": 1000,
+   "n_spikes_1s": 9
+  },
+  {
+   "specimen_id": 313862167,
+   "line": "Sst-IRES-Cre",
+   "dendrite": "aspiny",
+   "phenotype": "Sst",
+   "area": "VISl4",
+   "layer": "4",
+   "amp": 190,
+   "split": "train",
+   "rate_in": 200000.0,
+   "onset": 1000,
+   "n_spikes_1s": 40
+  },
+  {
+   "specimen_id": 313862167,
+   "line": "Sst-IRES-Cre",
+   "dendrite": "aspiny",
+   "phenotype": "Sst",
+   "area": "VISl4",
+   "layer": "4",
+   "amp": 230,
+   "split": "train",
+   "rate_in": 200000.0,
+   "onset": 1000,
+   "n_spikes_1s": 55
+  },
+  {
+   "specimen_id": 313862167,
+   "line": "Sst-IRES-Cre",
+   "dendrite": "aspiny",
+   "phenotype": "Sst",
+   "area": "VISl4",
+   "layer": "4",
+   "amp": 250,
+   "split": "train",
+   "rate_in": 200000.0,
+   "onset": 1000,
+   "n_spikes_1s": 62
+  },
+  {
+   "specimen_id": 313862167,
+   "line": "Sst-IRES-Cre",
+   "dendrite": "aspiny",
+   "phenotype": "Sst",
+   "area": "VISl4",
+   "layer": "4",
+   "amp": 110,
+   "split": "train",
+   "rate_in": 200000.0,
+   "onset": 1000,
+   "n_spikes_1s": 0
+  },
+  {
+   "specimen_id": 313862167,
+   "line": "Sst-IRES-Cre",
+   "dendrite": "aspiny",
+   "phenotype": "Sst",
+   "area": "VISl4",
+   "layer": "4",
+   "amp": 170,
+   "split": "val",
+   "rate_in": 200000.0,
+   "onset": 1000,
+   "n_spikes_1s": 31
+  },
+  {
+   "specimen_id": 313862167,
+   "line": "Sst-IRES-Cre",
+   "dendrite": "aspiny",
+   "phenotype": "Sst",
+   "area": "VISl4",
+   "layer": "4",
+   "amp": 150,
+   "split": "test_interp",
+   "rate_in": 200000.0,
+   "onset": 1000,
+   "n_spikes_1s": 23
+  },
+  {
+   "specimen_id": 313862167,
+   "line": "Sst-IRES-Cre",
+   "dendrite": "aspiny",
+   "phenotype": "Sst",
+   "area": "VISl4",
+   "layer": "4",
+   "amp": 210,
+   "split": "test_interp",
+   "rate_in": 200000.0,
+   "onset": 1000,
+   "n_spikes_1s": 47
+  },
+  {
+   "specimen_id": 313862167,
+   "line": "Sst-IRES-Cre",
+   "dendrite": "aspiny",
+   "phenotype": "Sst",
+   "area": "VISl4",
+   "layer": "4",
+   "amp": 270,
+   "split": "test_extrap",
+   "rate_in": 200000.0,
+   "onset": 1000,
+   "n_spikes_1s": 69
+  },
+  {
+   "specimen_id": 501570114,
+   "line": "Vip-IRES-Cre",
+   "dendrite": "aspiny",
+   "phenotype": "Vip",
+   "area": "VISp4",
+   "layer": "4",
+   "amp": 70,
+   "split": "train",
+   "rate_in": 50000.0,
+   "onset": 1000,
+   "n_spikes_1s": 2
+  },
+  {
+   "specimen_id": 501570114,
+   "line": "Vip-IRES-Cre",
+   "dendrite": "aspiny",
+   "phenotype": "Vip",
+   "area": "VISp4",
+   "layer": "4",
+   "amp": 130,
+   "split": "train",
+   "rate_in": 50000.0,
+   "onset": 1000,
+   "n_spikes_1s": 19
+  },
+  {
+   "specimen_id": 501570114,
+   "line": "Vip-IRES-Cre",
+   "dendrite": "aspiny",
+   "phenotype": "Vip",
+   "area": "VISp4",
+   "layer": "4",
+   "amp": 170,
+   "split": "train",
+   "rate_in": 50000.0,
+   "onset": 1000,
+   "n_spikes_1s": 28
+  },
+  {
+   "specimen_id": 501570114,
+   "line": "Vip-IRES-Cre",
+   "dendrite": "aspiny",
+   "phenotype": "Vip",
+   "area": "VISp4",
+   "layer": "4",
+   "amp": 190,
+   "split": "train",
+   "rate_in": 50000.0,
+   "onset": 1000,
+   "n_spikes_1s": 27
+  },
+  {
+   "specimen_id": 501570114,
+   "line": "Vip-IRES-Cre",
+   "dendrite": "aspiny",
+   "phenotype": "Vip",
+   "area": "VISp4",
+   "layer": "4",
+   "amp": 60,
+   "split": "train",
+   "rate_in": 50000.0,
+   "onset": 1000,
+   "n_spikes_1s": 0
+  },
+  {
+   "specimen_id": 501570114,
+   "line": "Vip-IRES-Cre",
+   "dendrite": "aspiny",
+   "phenotype": "Vip",
+   "area": "VISp4",
+   "layer": "4",
+   "amp": 110,
+   "split": "val",
+   "rate_in": 50000.0,
+   "onset": 1000,
+   "n_spikes_1s": 17
+  },
+  {
+   "specimen_id": 501570114,
+   "line": "Vip-IRES-Cre",
+   "dendrite": "aspiny",
+   "phenotype": "Vip",
+   "area": "VISp4",
+   "layer": "4",
+   "amp": 90,
+   "split": "test_interp",
+   "rate_in": 50000.0,
+   "onset": 1000,
+   "n_spikes_1s": 11
+  },
+  {
+   "specimen_id": 501570114,
+   "line": "Vip-IRES-Cre",
+   "dendrite": "aspiny",
+   "phenotype": "Vip",
+   "area": "VISp4",
+   "layer": "4",
+   "amp": 150,
+   "split": "test_interp",
+   "rate_in": 50000.0,
+   "onset": 1000,
+   "n_spikes_1s": 25
+  },
+  {
+   "specimen_id": 501570114,
+   "line": "Vip-IRES-Cre",
+   "dendrite": "aspiny",
+   "phenotype": "Vip",
+   "area": "VISp4",
+   "layer": "4",
+   "amp": 210,
+   "split": "test_extrap",
+   "rate_in": 50000.0,
+   "onset": 1000,
+   "n_spikes_1s": 34
+  },
+  {
+   "specimen_id": 501736631,
+   "line": "Vip-IRES-Cre",
+   "dendrite": "aspiny",
+   "phenotype": "Vip",
+   "area": "VISp2/3",
+   "layer": "2/3",
+   "amp": 250,
+   "split": "train",
+   "rate_in": 50000.0,
+   "onset": 1000,
+   "n_spikes_1s": 1
+  },
+  {
+   "specimen_id": 501736631,
+   "line": "Vip-IRES-Cre",
+   "dendrite": "aspiny",
+   "phenotype": "Vip",
+   "area": "VISp2/3",
+   "layer": "2/3",
+   "amp": 310,
+   "split": "train",
+   "rate_in": 50000.0,
+   "onset": 1000,
+   "n_spikes_1s": 12
+  },
+  {
+   "specimen_id": 501736631,
+   "line": "Vip-IRES-Cre",
+   "dendrite": "aspiny",
+   "phenotype": "Vip",
+   "area": "VISp2/3",
+   "layer": "2/3",
+   "amp": 330,
+   "split": "train",
+   "rate_in": 50000.0,
+   "onset": 1000,
+   "n_spikes_1s": 17
+  },
+  {
+   "specimen_id": 501736631,
+   "line": "Vip-IRES-Cre",
+   "dendrite": "aspiny",
+   "phenotype": "Vip",
+   "area": "VISp2/3",
+   "layer": "2/3",
+   "amp": 350,
+   "split": "train",
+   "rate_in": 50000.0,
+   "onset": 1000,
+   "n_spikes_1s": 22
+  },
+  {
+   "specimen_id": 501736631,
+   "line": "Vip-IRES-Cre",
+   "dendrite": "aspiny",
+   "phenotype": "Vip",
+   "area": "VISp2/3",
+   "layer": "2/3",
+   "amp": 240,
+   "split": "train",
+   "rate_in": 50000.0,
+   "onset": 1000,
+   "n_spikes_1s": 0
+  },
+  {
+   "specimen_id": 501736631,
+   "line": "Vip-IRES-Cre",
+   "dendrite": "aspiny",
+   "phenotype": "Vip",
+   "area": "VISp2/3",
+   "layer": "2/3",
+   "amp": 290,
+   "split": "val",
+   "rate_in": 50000.0,
+   "onset": 1000,
+   "n_spikes_1s": 7
+  },
+  {
+   "specimen_id": 501736631,
+   "line": "Vip-IRES-Cre",
+   "dendrite": "aspiny",
+   "phenotype": "Vip",
+   "area": "VISp2/3",
+   "layer": "2/3",
+   "amp": 270,
+   "split": "test_interp",
+   "rate_in": 50000.0,
+   "onset": 1000,
+   "n_spikes_1s": 2
+  },
+  {
+   "specimen_id": 501736631,
+   "line": "Vip-IRES-Cre",
+   "dendrite": "aspiny",
+   "phenotype": "Vip",
+   "area": "VISp2/3",
+   "layer": "2/3",
+   "amp": 320,
+   "split": "test_interp",
+   "rate_in": 50000.0,
+   "onset": 1000,
+   "n_spikes_1s": 1
+  },
+  {
+   "specimen_id": 501736631,
+   "line": "Vip-IRES-Cre",
+   "dendrite": "aspiny",
+   "phenotype": "Vip",
+   "area": "VISp2/3",
+   "layer": "2/3",
+   "amp": 370,
+   "split": "test_interp",
+   "rate_in": 50000.0,
+   "onset": 1000,
+   "n_spikes_1s": 24
+  },
+  {
+   "specimen_id": 501736631,
+   "line": "Vip-IRES-Cre",
+   "dendrite": "aspiny",
+   "phenotype": "Vip",
+   "area": "VISp2/3",
+   "layer": "2/3",
+   "amp": 390,
+   "split": "test_extrap",
+   "rate_in": 50000.0,
+   "onset": 1000,
+   "n_spikes_1s": 29
+  },
+  {
+   "specimen_id": 326734770,
+   "line": "Htr3a-Cre_NO152",
+   "dendrite": "aspiny",
+   "phenotype": "Htr3a",
+   "area": "VISp2/3",
+   "layer": "2/3",
+   "amp": 100,
+   "split": "train",
+   "rate_in": 200000.0,
+   "onset": 1000,
+   "n_spikes_1s": 2
+  },
+  {
+   "specimen_id": 326734770,
+   "line": "Htr3a-Cre_NO152",
+   "dendrite": "aspiny",
+   "phenotype": "Htr3a",
+   "area": "VISp2/3",
+   "layer": "2/3",
+   "amp": 150,
+   "split": "train",
+   "rate_in": 200000.0,
+   "onset": 1000,
+   "n_spikes_1s": 19
+  },
+  {
+   "specimen_id": 326734770,
+   "line": "Htr3a-Cre_NO152",
+   "dendrite": "aspiny",
+   "phenotype": "Htr3a",
+   "area": "VISp2/3",
+   "layer": "2/3",
+   "amp": 190,
+   "split": "train",
+   "rate_in": 200000.0,
+   "onset": 1000,
+   "n_spikes_1s": 27
+  },
+  {
+   "specimen_id": 326734770,
+   "line": "Htr3a-Cre_NO152",
+   "dendrite": "aspiny",
+   "phenotype": "Htr3a",
+   "area": "VISp2/3",
+   "layer": "2/3",
+   "amp": 210,
+   "split": "train",
+   "rate_in": 200000.0,
+   "onset": 1000,
+   "n_spikes_1s": 31
+  },
+  {
+   "specimen_id": 326734770,
+   "line": "Htr3a-Cre_NO152",
+   "dendrite": "aspiny",
+   "phenotype": "Htr3a",
+   "area": "VISp2/3",
+   "layer": "2/3",
+   "amp": 90,
+   "split": "train",
+   "rate_in": 200000.0,
+   "onset": 1000,
+   "n_spikes_1s": 0
+  },
+  {
+   "specimen_id": 326734770,
+   "line": "Htr3a-Cre_NO152",
+   "dendrite": "aspiny",
+   "phenotype": "Htr3a",
+   "area": "VISp2/3",
+   "layer": "2/3",
+   "amp": 130,
+   "split": "val",
+   "rate_in": 200000.0,
+   "onset": 1000,
+   "n_spikes_1s": 15
+  },
+  {
+   "specimen_id": 326734770,
+   "line": "Htr3a-Cre_NO152",
+   "dendrite": "aspiny",
+   "phenotype": "Htr3a",
+   "area": "VISp2/3",
+   "layer": "2/3",
+   "amp": 110,
+   "split": "test_interp",
+   "rate_in": 200000.0,
+   "onset": 1000,
+   "n_spikes_1s": 7
+  },
+  {
+   "specimen_id": 326734770,
+   "line": "Htr3a-Cre_NO152",
+   "dendrite": "aspiny",
+   "phenotype": "Htr3a",
+   "area": "VISp2/3",
+   "layer": "2/3",
+   "amp": 170,
+   "split": "test_interp",
+   "rate_in": 200000.0,
+   "onset": 1000,
+   "n_spikes_1s": 23
+  },
+  {
+   "specimen_id": 326734770,
+   "line": "Htr3a-Cre_NO152",
+   "dendrite": "aspiny",
+   "phenotype": "Htr3a",
+   "area": "VISp2/3",
+   "layer": "2/3",
+   "amp": 230,
+   "split": "test_interp",
+   "rate_in": 200000.0,
+   "onset": 1000,
+   "n_spikes_1s": 34
+  },
+  {
+   "specimen_id": 326734770,
+   "line": "Htr3a-Cre_NO152",
+   "dendrite": "aspiny",
+   "phenotype": "Htr3a",
+   "area": "VISp2/3",
+   "layer": "2/3",
+   "amp": 250,
+   "split": "test_extrap",
+   "rate_in": 200000.0,
+   "onset": 1000,
+   "n_spikes_1s": 36
+  },
+  {
+   "specimen_id": 326737743,
+   "line": "Htr3a-Cre_NO152",
+   "dendrite": "aspiny",
+   "phenotype": "Htr3a",
+   "area": "VISp5",
+   "layer": "5",
+   "amp": 240,
+   "split": "train",
+   "rate_in": 200000.0,
+   "onset": 1000,
+   "n_spikes_1s": 1
+  },
+  {
+   "specimen_id": 326737743,
+   "line": "Htr3a-Cre_NO152",
+   "dendrite": "aspiny",
+   "phenotype": "Htr3a",
+   "area": "VISp5",
+   "layer": "5",
+   "amp": 290,
+   "split": "train",
+   "rate_in": 200000.0,
+   "onset": 1000,
+   "n_spikes_1s": 3
+  },
+  {
+   "specimen_id": 326737743,
+   "line": "Htr3a-Cre_NO152",
+   "dendrite": "aspiny",
+   "phenotype": "Htr3a",
+   "area": "VISp5",
+   "layer": "5",
+   "amp": 330,
+   "split": "train",
+   "rate_in": 200000.0,
+   "onset": 1000,
+   "n_spikes_1s": 4
+  },
+  {
+   "specimen_id": 326737743,
+   "line": "Htr3a-Cre_NO152",
+   "dendrite": "aspiny",
+   "phenotype": "Htr3a",
+   "area": "VISp5",
+   "layer": "5",
+   "amp": 230,
+   "split": "train",
+   "rate_in": 200000.0,
+   "onset": 1000,
+   "n_spikes_1s": 0
+  },
+  {
+   "specimen_id": 326737743,
+   "line": "Htr3a-Cre_NO152",
+   "dendrite": "aspiny",
+   "phenotype": "Htr3a",
+   "area": "VISp5",
+   "layer": "5",
+   "amp": 270,
+   "split": "val",
+   "rate_in": 200000.0,
+   "onset": 1000,
+   "n_spikes_1s": 1
+  },
+  {
+   "specimen_id": 326737743,
+   "line": "Htr3a-Cre_NO152",
+   "dendrite": "aspiny",
+   "phenotype": "Htr3a",
+   "area": "VISp5",
+   "layer": "5",
+   "amp": 250,
+   "split": "test_interp",
+   "rate_in": 200000.0,
+   "onset": 1000,
+   "n_spikes_1s": 1
+  },
+  {
+   "specimen_id": 326737743,
+   "line": "Htr3a-Cre_NO152",
+   "dendrite": "aspiny",
+   "phenotype": "Htr3a",
+   "area": "VISp5",
+   "layer": "5",
+   "amp": 310,
+   "split": "test_interp",
+   "rate_in": 200000.0,
+   "onset": 1000,
+   "n_spikes_1s": 2
+  },
+  {
+   "specimen_id": 326737743,
+   "line": "Htr3a-Cre_NO152",
+   "dendrite": "aspiny",
+   "phenotype": "Htr3a",
+   "area": "VISp5",
+   "layer": "5",
+   "amp": 350,
+   "split": "test_extrap",
+   "rate_in": 200000.0,
+   "onset": 1000,
+   "n_spikes_1s": 10
+  }
+ ],
+ "cells": [
+  {
+   "specimen_id": 313860745,
+   "line": "Rorb-IRES2-Cre",
+   "dendrite": "spiny",
+   "area": "VISp5",
+   "layer": "5",
+   "erwkf": 496895112,
+   "sweeps": {
+    "-110": {
+     "sweep": 24,
+     "n_spikes": 0,
+     "start": 1.02
+    },
+    "-90": {
+     "sweep": 25,
+     "n_spikes": 0,
+     "start": 1.02
+    },
+    "-70": {
+     "sweep": 26,
+     "n_spikes": 0,
+     "start": 1.02
+    },
+    "-50": {
+     "sweep": 27,
+     "n_spikes": 0,
+     "start": 1.02
+    },
+    "-30": {
+     "sweep": 28,
+     "n_spikes": 0,
+     "start": 1.02
+    },
+    "-10": {
+     "sweep": 29,
+     "n_spikes": 0,
+     "start": 1.02
+    },
+    "10": {
+     "sweep": 30,
+     "n_spikes": 0,
+     "start": 1.02
+    },
+    "30": {
+     "sweep": 31,
+     "n_spikes": 0,
+     "start": 1.02
+    },
+    "50": {
+     "sweep": 32,
+     "n_spikes": 0,
+     "start": 1.02
+    },
+    "70": {
+     "sweep": 33,
+     "n_spikes": 7,
+     "start": 1.02
+    },
+    "90": {
+     "sweep": 34,
+     "n_spikes": 11,
+     "start": 1.02
+    },
+    "110": {
+     "sweep": 35,
+     "n_spikes": 15,
+     "start": 1.02
+    },
+    "130": {
+     "sweep": 36,
+     "n_spikes": 19,
+     "start": 1.02
+    },
+    "150": {
+     "sweep": 37,
+     "n_spikes": 23,
+     "start": 1.02
+    },
+    "170": {
+     "sweep": 38,
+     "n_spikes": 26,
+     "start": 1.02
+    },
+    "190": {
+     "sweep": 39,
+     "n_spikes": 28,
+     "start": 1.02
+    },
+    "210": {
+     "sweep": 40,
+     "n_spikes": 30,
+     "start": 1.02
+    },
+    "60": {
+     "sweep": 41,
+     "n_spikes": 2,
+     "start": 1.02
+    }
+   },
+   "n_supra": 9
+  },
+  {
+   "specimen_id": 314529406,
+   "line": "Rorb-IRES2-Cre",
+   "dendrite": "spiny",
+   "area": "VISp4",
+   "layer": "4",
+   "erwkf": 496895254,
+   "sweeps": {
+    "-110": {
+     "sweep": 23,
+     "n_spikes": 0,
+     "start": 1.02
+    },
+    "-90": {
+     "sweep": 24,
+     "n_spikes": 0,
+     "start": 1.02
+    },
+    "-70": {
+     "sweep": 25,
+     "n_spikes": 0,
+     "start": 1.02
+    },
+    "-50": {
+     "sweep": 26,
+     "n_spikes": 0,
+     "start": 1.02
+    },
+    "-30": {
+     "sweep": 27,
+     "n_spikes": 0,
+     "start": 1.02
+    },
+    "-10": {
+     "sweep": 28,
+     "n_spikes": 0,
+     "start": 1.02
+    },
+    "10": {
+     "sweep": 29,
+     "n_spikes": 0,
+     "start": 1.02
+    },
+    "30": {
+     "sweep": 30,
+     "n_spikes": 0,
+     "start": 1.02
+    },
+    "50": {
+     "sweep": 31,
+     "n_spikes": 4,
+     "start": 1.02
+    },
+    "70": {
+     "sweep": 32,
+     "n_spikes": 8,
+     "start": 1.02
+    },
+    "90": {
+     "sweep": 33,
+     "n_spikes": 15,
+     "start": 1.02
+    },
+    "110": {
+     "sweep": 34,
+     "n_spikes": 20,
+     "start": 1.02
+    },
+    "130": {
+     "sweep": 35,
+     "n_spikes": 24,
+     "start": 1.02
+    },
+    "150": {
+     "sweep": 36,
+     "n_spikes": 27,
+     "start": 1.02
+    },
+    "170": {
+     "sweep": 37,
+     "n_spikes": 29,
+     "start": 1.02
+    },
+    "190": {
+     "sweep": 38,
+     "n_spikes": 31,
+     "start": 1.02
+    },
+    "40": {
+     "sweep": 39,
+     "n_spikes": 0,
+     "start": 1.02
+    },
+    "80": {
+     "sweep": 45,
+     "n_spikes": 1,
+     "start": 1.02
+    }
+   },
+   "n_supra": 9
+  },
+  {
+   "specimen_id": 313861794,
+   "line": "Scnn1a-Tg3-Cre",
+   "dendrite": "spiny",
+   "area": "VISl4",
+   "layer": "4",
+   "erwkf": 491200821,
+   "sweeps": {
+    "-110": {
+     "sweep": 22,
+     "n_spikes": 0,
+     "start": 1.02
+    },
+    "-90": {
+     "sweep": 23,
+     "n_spikes": 0,
+     "start": 1.02
+    },
+    "-70": {
+     "sweep": 24,
+     "n_spikes": 0,
+     "start": 1.02
+    },
+    "-50": {
+     "sweep": 25,
+     "n_spikes": 0,
+     "start": 1.02
+    },
+    "-30": {
+     "sweep": 26,
+     "n_spikes": 0,
+     "start": 1.02
+    },
+    "-10": {
+     "sweep": 27,
+     "n_spikes": 0,
+     "start": 1.02
+    },
+    "10": {
+     "sweep": 28,
+     "n_spikes": 0,
+     "start": 1.02
+    },
+    "30": {
+     "sweep": 29,
+     "n_spikes": 0,
+     "start": 1.02
+    },
+    "50": {
+     "sweep": 30,
+     "n_spikes": 0,
+     "start": 1.02
+    },
+    "70": {
+     "sweep": 31,
+     "n_spikes": 0,
+     "start": 1.02
+    },
+    "90": {
+     "sweep": 32,
+     "n_spikes": 0,
+     "start": 1.02
+    },
+    "110": {
+     "sweep": 33,
+     "n_spikes": 1,
+     "start": 1.02
+    },
+    "130": {
+     "sweep": 34,
+     "n_spikes": 2,
+     "start": 1.02
+    },
+    "150": {
+     "sweep": 35,
+     "n_spikes": 4,
+     "start": 1.02
+    },
+    "170": {
+     "sweep": 36,
+     "n_spikes": 5,
+     "start": 1.02
+    },
+    "190": {
+     "sweep": 37,
+     "n_spikes": 7,
+     "start": 1.02
+    },
+    "210": {
+     "sweep": 38,
+     "n_spikes": 10,
+     "start": 1.02
+    },
+    "230": {
+     "sweep": 39,
+     "n_spikes": 11,
+     "start": 1.02
+    },
+    "250": {
+     "sweep": 40,
+     "n_spikes": 10,
+     "start": 1.02
+    }
+   },
+   "n_supra": 8
+  },
+  {
+   "specimen_id": 313861828,
+   "line": "Scnn1a-Tg3-Cre",
+   "dendrite": "spiny",
+   "area": "VISp4",
+   "layer": "4",
+   "erwkf": 496894906,
+   "sweeps": {
+    "-110": {
+     "sweep": 21,
+     "n_spikes": 0,
+     "start": 1.02
+    },
+    "-90": {
+     "sweep": 22,
+     "n_spikes": 0,
+     "start": 1.02
+    },
+    "-70": {
+     "sweep": 23,
+     "n_spikes": 0,
+     "start": 1.02
+    },
+    "-50": {
+     "sweep": 24,
+     "n_spikes": 0,
+     "start": 1.02
+    },
+    "-30": {
+     "sweep": 25,
+     "n_spikes": 0,
+     "start": 1.02
+    },
+    "-10": {
+     "sweep": 26,
+     "n_spikes": 0,
+     "start": 1.02
+    },
+    "10": {
+     "sweep": 27,
+     "n_spikes": 0,
+     "start": 1.02
+    },
+    "30": {
+     "sweep": 28,
+     "n_spikes": 0,
+     "start": 1.02
+    },
+    "50": {
+     "sweep": 29,
+     "n_spikes": 0,
+     "start": 1.02
+    },
+    "70": {
+     "sweep": 30,
+     "n_spikes": 1,
+     "start": 1.02
+    },
+    "90": {
+     "sweep": 31,
+     "n_spikes": 11,
+     "start": 1.02
+    },
+    "110": {
+     "sweep": 32,
+     "n_spikes": 14,
+     "start": 1.02
+    },
+    "130": {
+     "sweep": 33,
+     "n_spikes": 17,
+     "start": 1.02
+    },
+    "150": {
+     "sweep": 34,
+     "n_spikes": 20,
+     "start": 1.02
+    },
+    "170": {
+     "sweep": 35,
+     "n_spikes": 22,
+     "start": 1.02
+    },
+    "190": {
+     "sweep": 36,
+     "n_spikes": 26,
+     "start": 1.02
+    },
+    "210": {
+     "sweep": 37,
+     "n_spikes": 29,
+     "start": 1.02
+    }
+   },
+   "n_supra": 8
+  },
+  {
+   "specimen_id": 318733871,
+   "line": "Nr5a1-Cre",
+   "dendrite": "spiny",
+   "area": "VISp4",
+   "layer": "4",
+   "erwkf": 491198860,
+   "sweeps": {
+    "-110": {
+     "sweep": 22,
+     "n_spikes": 0,
+     "start": 1.02
+    },
+    "-90": {
+     "sweep": 23,
+     "n_spikes": 0,
+     "start": 1.02
+    },
+    "-70": {
+     "sweep": 24,
+     "n_spikes": 0,
+     "start": 1.02
+    },
+    "-50": {
+     "sweep": 25,
+     "n_spikes": 0,
+     "start": 1.02
+    },
+    "-30": {
+     "sweep": 26,
+     "n_spikes": 0,
+     "start": 1.02
+    },
+    "-10": {
+     "sweep": 27,
+     "n_spikes": 0,
+     "start": 1.02
+    },
+    "50": {
+     "sweep": 30,
+     "n_spikes": 0,
+     "start": 1.02
+    },
+    "70": {
+     "sweep": 31,
+     "n_spikes": 2,
+     "start": 1.02
+    },
+    "90": {
+     "sweep": 32,
+     "n_spikes": 4,
+     "start": 1.02
+    },
+    "110": {
+     "sweep": 33,
+     "n_spikes": 10,
+     "start": 1.02
+    },
+    "130": {
+     "sweep": 34,
+     "n_spikes": 14,
+     "start": 1.02
+    },
+    "150": {
+     "sweep": 35,
+     "n_spikes": 18,
+     "start": 1.02
+    },
+    "170": {
+     "sweep": 36,
+     "n_spikes": 21,
+     "start": 1.02
+    },
+    "190": {
+     "sweep": 37,
+     "n_spikes": 22,
+     "start": 1.02
+    },
+    "210": {
+     "sweep": 38,
+     "n_spikes": 28,
+     "start": 1.02
+    },
+    "60": {
+     "sweep": 39,
+     "n_spikes": 0,
+     "start": 1.02
+    },
+    "80": {
+     "sweep": 41,
+     "n_spikes": 0,
+     "start": 1.02
+    }
+   },
+   "n_supra": 8
+  },
+  {
+   "specimen_id": 318808427,
+   "line": "Nr5a1-Cre",
+   "dendrite": "spiny",
+   "area": "VISp2/3",
+   "layer": "2/3",
+   "erwkf": 491199000,
+   "sweeps": {
+    "-110": {
+     "sweep": 25,
+     "n_spikes": 0,
+     "start": 1.02
+    },
+    "-70": {
+     "sweep": 27,
+     "n_spikes": 0,
+     "start": 1.02
+    },
+    "-50": {
+     "sweep": 28,
+     "n_spikes": 0,
+     "start": 1.02
+    },
+    "-30": {
+     "sweep": 29,
+     "n_spikes": 0,
+     "start": 1.02
+    },
+    "10": {
+     "sweep": 31,
+     "n_spikes": 0,
+     "start": 1.02
+    },
+    "30": {
+     "sweep": 32,
+     "n_spikes": 0,
+     "start": 1.02
+    },
+    "50": {
+     "sweep": 33,
+     "n_spikes": 0,
+     "start": 1.02
+    },
+    "70": {
+     "sweep": 34,
+     "n_spikes": 0,
+     "start": 1.02
+    },
+    "90": {
+     "sweep": 35,
+     "n_spikes": 0,
+     "start": 1.02
+    },
+    "110": {
+     "sweep": 36,
+     "n_spikes": 0,
+     "start": 1.02
+    },
+    "130": {
+     "sweep": 37,
+     "n_spikes": 1,
+     "start": 1.02
+    },
+    "150": {
+     "sweep": 38,
+     "n_spikes": 8,
+     "start": 1.02
+    },
+    "170": {
+     "sweep": 39,
+     "n_spikes": 13,
+     "start": 1.02
+    },
+    "190": {
+     "sweep": 40,
+     "n_spikes": 19,
+     "start": 1.02
+    },
+    "210": {
+     "sweep": 41,
+     "n_spikes": 22,
+     "start": 1.02
+    },
+    "230": {
+     "sweep": 42,
+     "n_spikes": 22,
+     "start": 1.02
+    },
+    "250": {
+     "sweep": 43,
+     "n_spikes": 27,
+     "start": 1.02
+    },
+    "270": {
+     "sweep": 44,
+     "n_spikes": 29,
+     "start": 1.02
+    }
+   },
+   "n_supra": 8
+  },
+  {
+   "specimen_id": 325815086,
+   "line": "Rbp4-Cre_KL100",
+   "dendrite": "spiny",
+   "area": "VISp4",
+   "layer": "4",
+   "erwkf": 664253431,
+   "sweeps": {
+    "-110": {
+     "sweep": 33,
+     "n_spikes": 0,
+     "start": 1.02
+    },
+    "-90": {
+     "sweep": 34,
+     "n_spikes": 0,
+     "start": 1.02
+    },
+    "-70": {
+     "sweep": 35,
+     "n_spikes": 0,
+     "start": 1.02
+    },
+    "-50": {
+     "sweep": 36,
+     "n_spikes": 0,
+     "start": 1.02
+    },
+    "-30": {
+     "sweep": 37,
+     "n_spikes": 0,
+     "start": 1.02
+    },
+    "-10": {
+     "sweep": 38,
+     "n_spikes": 0,
+     "start": 1.02
+    },
+    "10": {
+     "sweep": 39,
+     "n_spikes": 0,
+     "start": 1.02
+    },
+    "30": {
+     "sweep": 40,
+     "n_spikes": 0,
+     "start": 1.02
+    },
+    "50": {
+     "sweep": 41,
+     "n_spikes": 1,
+     "start": 1.02
+    },
+    "70": {
+     "sweep": 42,
+     "n_spikes": 4,
+     "start": 1.02
+    },
+    "90": {
+     "sweep": 43,
+     "n_spikes": 6,
+     "start": 1.02
+    },
+    "110": {
+     "sweep": 44,
+     "n_spikes": 8,
+     "start": 1.02
+    },
+    "130": {
+     "sweep": 45,
+     "n_spikes": 10,
+     "start": 1.02
+    },
+    "150": {
+     "sweep": 46,
+     "n_spikes": 12,
+     "start": 1.02
+    },
+    "170": {
+     "sweep": 47,
+     "n_spikes": 14,
+     "start": 1.02
+    }
+   },
+   "n_supra": 7
+  },
+  {
+   "specimen_id": 325853048,
+   "line": "Rbp4-Cre_KL100",
+   "dendrite": "spiny",
+   "area": "VISp5",
+   "layer": "5",
+   "erwkf": 491202717,
+   "sweeps": {
+    "-110": {
+     "sweep": 29,
+     "n_spikes": 0,
+     "start": 1.02
+    },
+    "-90": {
+     "sweep": 30,
+     "n_spikes": 0,
+     "start": 1.02
+    },
+    "-70": {
+     "sweep": 31,
+     "n_spikes": 0,
+     "start": 1.02
+    },
+    "-50": {
+     "sweep": 32,
+     "n_spikes": 0,
+     "start": 1.02
+    },
+    "-30": {
+     "sweep": 33,
+     "n_spikes": 0,
+     "start": 1.02
+    },
+    "-10": {
+     "sweep": 34,
+     "n_spikes": 0,
+     "start": 1.02
+    },
+    "10": {
+     "sweep": 35,
+     "n_spikes": 0,
+     "start": 1.02
+    },
+    "30": {
+     "sweep": 36,
+     "n_spikes": 0,
+     "start": 1.02
+    },
+    "50": {
+     "sweep": 37,
+     "n_spikes": 0,
+     "start": 1.02
+    },
+    "70": {
+     "sweep": 38,
+     "n_spikes": 0,
+     "start": 1.02
+    },
+    "90": {
+     "sweep": 39,
+     "n_spikes": 4,
+     "start": 1.02
+    },
+    "110": {
+     "sweep": 40,
+     "n_spikes": 7,
+     "start": 1.02
+    },
+    "130": {
+     "sweep": 41,
+     "n_spikes": 10,
+     "start": 1.02
+    },
+    "150": {
+     "sweep": 42,
+     "n_spikes": 13,
+     "start": 1.02
+    },
+    "170": {
+     "sweep": 43,
+     "n_spikes": 15,
+     "start": 1.02
+    },
+    "190": {
+     "sweep": 44,
+     "n_spikes": 17,
+     "start": 1.02
+    },
+    "210": {
+     "sweep": 45,
+     "n_spikes": 18,
+     "start": 1.02
+    },
+    "230": {
+     "sweep": 46,
+     "n_spikes": 20,
+     "start": 1.02
+    },
+    "80": {
+     "sweep": 48,
+     "n_spikes": 0,
+     "start": 1.02
+    },
+    "100": {
+     "sweep": 62,
+     "n_spikes": 1,
+     "start": 1.02
+    }
+   },
+   "n_supra": 9
+  },
+  {
+   "specimen_id": 313861411,
+   "line": "Pvalb-IRES-Cre",
+   "dendrite": "aspiny",
+   "area": "VISpm4",
+   "layer": "4",
+   "erwkf": 496895264,
+   "sweeps": {
+    "-110": {
+     "sweep": 23,
+     "n_spikes": 0,
+     "start": 1.02
+    },
+    "-90": {
+     "sweep": 24,
+     "n_spikes": 0,
+     "start": 1.02
+    },
+    "-70": {
+     "sweep": 25,
+     "n_spikes": 0,
+     "start": 1.02
+    },
+    "-50": {
+     "sweep": 26,
+     "n_spikes": 0,
+     "start": 1.02
+    },
+    "-30": {
+     "sweep": 27,
+     "n_spikes": 0,
+     "start": 1.02
+    },
+    "-10": {
+     "sweep": 28,
+     "n_spikes": 0,
+     "start": 1.02
+    },
+    "10": {
+     "sweep": 29,
+     "n_spikes": 0,
+     "start": 1.02
+    },
+    "30": {
+     "sweep": 30,
+     "n_spikes": 0,
+     "start": 1.02
+    },
+    "50": {
+     "sweep": 31,
+     "n_spikes": 0,
+     "start": 1.02
+    },
+    "70": {
+     "sweep": 32,
+     "n_spikes": 0,
+     "start": 1.02
+    },
+    "90": {
+     "sweep": 33,
+     "n_spikes": 0,
+     "start": 1.02
+    },
+    "110": {
+     "sweep": 34,
+     "n_spikes": 0,
+     "start": 1.02
+    },
+    "130": {
+     "sweep": 35,
+     "n_spikes": 0,
+     "start": 1.02
+    },
+    "150": {
+     "sweep": 36,
+     "n_spikes": 0,
+     "start": 1.02
+    },
+    "170": {
+     "sweep": 37,
+     "n_spikes": 20,
+     "start": 1.02
+    },
+    "190": {
+     "sweep": 38,
+     "n_spikes": 56,
+     "start": 1.02
+    },
+    "210": {
+     "sweep": 39,
+     "n_spikes": 72,
+     "start": 1.02
+    },
+    "230": {
+     "sweep": 40,
+     "n_spikes": 89,
+     "start": 1.02
+    },
+    "250": {
+     "sweep": 41,
+     "n_spikes": 102,
+     "start": 1.02
+    },
+    "270": {
+     "sweep": 42,
+     "n_spikes": 114,
+     "start": 1.02
+    },
+    "290": {
+     "sweep": 43,
+     "n_spikes": 126,
+     "start": 1.02
+    },
+    "310": {
+     "sweep": 44,
+     "n_spikes": 137,
+     "start": 1.02
+    },
+    "160": {
+     "sweep": 47,
+     "n_spikes": 26,
+     "start": 1.02
+    }
+   },
+   "n_supra": 9
+  },
+  {
+   "specimen_id": 313861608,
+   "line": "Pvalb-IRES-Cre",
+   "dendrite": "aspiny",
+   "area": "VISp5",
+   "layer": "5",
+   "erwkf": 491200051,
+   "sweeps": {
+    "-110": {
+     "sweep": 21,
+     "n_spikes": 0,
+     "start": 1.02
+    },
+    "-70": {
+     "sweep": 23,
+     "n_spikes": 0,
+     "start": 1.02
+    },
+    "-50": {
+     "sweep": 24,
+     "n_spikes": 0,
+     "start": 1.02
+    },
+    "-30": {
+     "sweep": 25,
+     "n_spikes": 0,
+     "start": 1.02
+    },
+    "-10": {
+     "sweep": 26,
+     "n_spikes": 0,
+     "start": 1.02
+    },
+    "30": {
+     "sweep": 28,
+     "n_spikes": 0,
+     "start": 1.02
+    },
+    "50": {
+     "sweep": 29,
+     "n_spikes": 0,
+     "start": 1.02
+    },
+    "70": {
+     "sweep": 30,
+     "n_spikes": 0,
+     "start": 1.02
+    },
+    "90": {
+     "sweep": 31,
+     "n_spikes": 0,
+     "start": 1.02
+    },
+    "110": {
+     "sweep": 32,
+     "n_spikes": 0,
+     "start": 1.02
+    },
+    "130": {
+     "sweep": 33,
+     "n_spikes": 0,
+     "start": 1.02
+    },
+    "150": {
+     "sweep": 34,
+     "n_spikes": 0,
+     "start": 1.02
+    },
+    "170": {
+     "sweep": 35,
+     "n_spikes": 0,
+     "start": 1.02
+    },
+    "190": {
+     "sweep": 36,
+     "n_spikes": 0,
+     "start": 1.02
+    },
+    "210": {
+     "sweep": 37,
+     "n_spikes": 0,
+     "start": 1.02
+    },
+    "250": {
+     "sweep": 39,
+     "n_spikes": 0,
+     "start": 1.02
+    },
+    "270": {
+     "sweep": 40,
+     "n_spikes": 0,
+     "start": 1.02
+    },
+    "290": {
+     "sweep": 41,
+     "n_spikes": 0,
+     "start": 1.02
+    },
+    "310": {
+     "sweep": 42,
+     "n_spikes": 1,
+     "start": 1.02
+    },
+    "330": {
+     "sweep": 43,
+     "n_spikes": 5,
+     "start": 1.02
+    },
+    "350": {
+     "sweep": 44,
+     "n_spikes": 47,
+     "start": 1.02
+    },
+    "370": {
+     "sweep": 45,
+     "n_spikes": 121,
+     "start": 1.02
+    },
+    "390": {
+     "sweep": 46,
+     "n_spikes": 149,
+     "start": 1.02
+    },
+    "410": {
+     "sweep": 47,
+     "n_spikes": 162,
+     "start": 1.02
+    },
+    "430": {
+     "sweep": 48,
+     "n_spikes": 183,
+     "start": 1.02
+    },
+    "450": {
+     "sweep": 49,
+     "n_spikes": 198,
+     "start": 1.02
+    },
+    "300": {
+     "sweep": 50,
+     "n_spikes": 1,
+     "start": 1.02
+    },
+    "280": {
+     "sweep": 52,
+     "n_spikes": 0,
+     "start": 1.02
+    }
+   },
+   "n_supra": 10
+  },
+  {
+   "specimen_id": 313862134,
+   "line": "Sst-IRES-Cre",
+   "dendrite": "aspiny",
+   "area": "VISp5",
+   "layer": "5",
+   "erwkf": 491199260,
+   "sweeps": {
+    "-110": {
+     "sweep": 25,
+     "n_spikes": 0,
+     "start": 1.02
+    },
+    "-90": {
+     "sweep": 26,
+     "n_spikes": 0,
+     "start": 1.02
+    },
+    "-70": {
+     "sweep": 27,
+     "n_spikes": 0,
+     "start": 1.02
+    },
+    "-50": {
+     "sweep": 28,
+     "n_spikes": 0,
+     "start": 1.02
+    },
+    "-30": {
+     "sweep": 29,
+     "n_spikes": 0,
+     "start": 1.02
+    },
+    "-10": {
+     "sweep": 30,
+     "n_spikes": 0,
+     "start": 1.02
+    },
+    "10": {
+     "sweep": 31,
+     "n_spikes": 0,
+     "start": 1.02
+    },
+    "30": {
+     "sweep": 32,
+     "n_spikes": 0,
+     "start": 1.02
+    },
+    "50": {
+     "sweep": 33,
+     "n_spikes": 0,
+     "start": 1.02
+    },
+    "70": {
+     "sweep": 34,
+     "n_spikes": 0,
+     "start": 1.02
+    },
+    "90": {
+     "sweep": 35,
+     "n_spikes": 0,
+     "start": 1.02
+    },
+    "110": {
+     "sweep": 36,
+     "n_spikes": 1,
+     "start": 1.02
+    },
+    "130": {
+     "sweep": 37,
+     "n_spikes": 39,
+     "start": 1.02
+    },
+    "150": {
+     "sweep": 38,
+     "n_spikes": 55,
+     "start": 1.02
+    },
+    "170": {
+     "sweep": 39,
+     "n_spikes": 67,
+     "start": 1.02
+    },
+    "190": {
+     "sweep": 40,
+     "n_spikes": 79,
+     "start": 1.02
+    },
+    "210": {
+     "sweep": 41,
+     "n_spikes": 90,
+     "start": 1.02
+    },
+    "230": {
+     "sweep": 42,
+     "n_spikes": 98,
+     "start": 1.02
+    },
+    "250": {
+     "sweep": 43,
+     "n_spikes": 107,
+     "start": 1.02
+    },
+    "100": {
+     "sweep": 44,
+     "n_spikes": 0,
+     "start": 1.02
+    }
+   },
+   "n_supra": 8
+  },
+  {
+   "specimen_id": 313862167,
+   "line": "Sst-IRES-Cre",
+   "dendrite": "aspiny",
+   "area": "VISl4",
+   "layer": "4",
+   "erwkf": 491199181,
+   "sweeps": {
+    "-110": {
+     "sweep": 22,
+     "n_spikes": 0,
+     "start": 1.02
+    },
+    "-90": {
+     "sweep": 23,
+     "n_spikes": 0,
+     "start": 1.02
+    },
+    "-70": {
+     "sweep": 24,
+     "n_spikes": 0,
+     "start": 1.02
+    },
+    "-50": {
+     "sweep": 25,
+     "n_spikes": 0,
+     "start": 1.02
+    },
+    "-30": {
+     "sweep": 26,
+     "n_spikes": 0,
+     "start": 1.02
+    },
+    "-10": {
+     "sweep": 27,
+     "n_spikes": 0,
+     "start": 1.02
+    },
+    "10": {
+     "sweep": 28,
+     "n_spikes": 0,
+     "start": 1.02
+    },
+    "30": {
+     "sweep": 29,
+     "n_spikes": 0,
+     "start": 1.02
+    },
+    "50": {
+     "sweep": 30,
+     "n_spikes": 0,
+     "start": 1.02
+    },
+    "70": {
+     "sweep": 31,
+     "n_spikes": 0,
+     "start": 1.02
+    },
+    "90": {
+     "sweep": 32,
+     "n_spikes": 0,
+     "start": 1.02
+    },
+    "110": {
+     "sweep": 33,
+     "n_spikes": 0,
+     "start": 1.02
+    },
+    "130": {
+     "sweep": 34,
+     "n_spikes": 9,
+     "start": 1.02
+    },
+    "150": {
+     "sweep": 35,
+     "n_spikes": 23,
+     "start": 1.02
+    },
+    "170": {
+     "sweep": 36,
+     "n_spikes": 31,
+     "start": 1.02
+    },
+    "190": {
+     "sweep": 37,
+     "n_spikes": 40,
+     "start": 1.02
+    },
+    "210": {
+     "sweep": 38,
+     "n_spikes": 47,
+     "start": 1.02
+    },
+    "230": {
+     "sweep": 39,
+     "n_spikes": 55,
+     "start": 1.02
+    },
+    "250": {
+     "sweep": 40,
+     "n_spikes": 62,
+     "start": 1.02
+    },
+    "270": {
+     "sweep": 41,
+     "n_spikes": 69,
+     "start": 1.02
+    }
+   },
+   "n_supra": 8
+  },
+  {
+   "specimen_id": 501570114,
+   "line": "Vip-IRES-Cre",
+   "dendrite": "aspiny",
+   "area": "VISp4",
+   "layer": "4",
+   "erwkf": 567445804,
+   "sweeps": {
+    "-110": {
+     "sweep": 21,
+     "n_spikes": 0,
+     "start": 1.02
+    },
+    "-90": {
+     "sweep": 22,
+     "n_spikes": 0,
+     "start": 1.02
+    },
+    "-70": {
+     "sweep": 23,
+     "n_spikes": 0,
+     "start": 1.02
+    },
+    "-50": {
+     "sweep": 24,
+     "n_spikes": 0,
+     "start": 1.02
+    },
+    "-30": {
+     "sweep": 25,
+     "n_spikes": 0,
+     "start": 1.02
+    },
+    "-10": {
+     "sweep": 26,
+     "n_spikes": 0,
+     "start": 1.02
+    },
+    "10": {
+     "sweep": 27,
+     "n_spikes": 0,
+     "start": 1.02
+    },
+    "30": {
+     "sweep": 28,
+     "n_spikes": 0,
+     "start": 1.02
+    },
+    "50": {
+     "sweep": 29,
+     "n_spikes": 0,
+     "start": 1.02
+    },
+    "70": {
+     "sweep": 30,
+     "n_spikes": 2,
+     "start": 1.02
+    },
+    "90": {
+     "sweep": 31,
+     "n_spikes": 11,
+     "start": 1.02
+    },
+    "110": {
+     "sweep": 32,
+     "n_spikes": 17,
+     "start": 1.02
+    },
+    "130": {
+     "sweep": 33,
+     "n_spikes": 19,
+     "start": 1.02
+    },
+    "150": {
+     "sweep": 34,
+     "n_spikes": 25,
+     "start": 1.02
+    },
+    "170": {
+     "sweep": 35,
+     "n_spikes": 28,
+     "start": 1.02
+    },
+    "190": {
+     "sweep": 36,
+     "n_spikes": 27,
+     "start": 1.02
+    },
+    "210": {
+     "sweep": 37,
+     "n_spikes": 34,
+     "start": 1.02
+    },
+    "60": {
+     "sweep": 38,
+     "n_spikes": 0,
+     "start": 1.02
+    }
+   },
+   "n_supra": 8
+  },
+  {
+   "specimen_id": 501736631,
+   "line": "Vip-IRES-Cre",
+   "dendrite": "aspiny",
+   "area": "VISp2/3",
+   "layer": "2/3",
+   "erwkf": 515460611,
+   "sweeps": {
+    "-110": {
+     "sweep": 24,
+     "n_spikes": 0,
+     "start": 1.02
+    },
+    "-90": {
+     "sweep": 25,
+     "n_spikes": 0,
+     "start": 1.02
+    },
+    "-70": {
+     "sweep": 26,
+     "n_spikes": 0,
+     "start": 1.02
+    },
+    "-30": {
+     "sweep": 28,
+     "n_spikes": 0,
+     "start": 1.02
+    },
+    "-10": {
+     "sweep": 29,
+     "n_spikes": 0,
+     "start": 1.02
+    },
+    "10": {
+     "sweep": 30,
+     "n_spikes": 0,
+     "start": 1.02
+    },
+    "30": {
+     "sweep": 31,
+     "n_spikes": 0,
+     "start": 1.02
+    },
+    "50": {
+     "sweep": 32,
+     "n_spikes": 0,
+     "start": 1.02
+    },
+    "70": {
+     "sweep": 33,
+     "n_spikes": 0,
+     "start": 1.02
+    },
+    "90": {
+     "sweep": 34,
+     "n_spikes": 0,
+     "start": 1.02
+    },
+    "110": {
+     "sweep": 35,
+     "n_spikes": 0,
+     "start": 1.02
+    },
+    "130": {
+     "sweep": 36,
+     "n_spikes": 0,
+     "start": 1.02
+    },
+    "150": {
+     "sweep": 37,
+     "n_spikes": 0,
+     "start": 1.02
+    },
+    "170": {
+     "sweep": 38,
+     "n_spikes": 0,
+     "start": 1.02
+    },
+    "190": {
+     "sweep": 39,
+     "n_spikes": 0,
+     "start": 1.02
+    },
+    "210": {
+     "sweep": 40,
+     "n_spikes": 0,
+     "start": 1.02
+    },
+    "230": {
+     "sweep": 41,
+     "n_spikes": 0,
+     "start": 1.02
+    },
+    "250": {
+     "sweep": 42,
+     "n_spikes": 1,
+     "start": 1.02
+    },
+    "270": {
+     "sweep": 43,
+     "n_spikes": 2,
+     "start": 1.02
+    },
+    "290": {
+     "sweep": 44,
+     "n_spikes": 7,
+     "start": 1.02
+    },
+    "310": {
+     "sweep": 45,
+     "n_spikes": 12,
+     "start": 1.02
+    },
+    "330": {
+     "sweep": 46,
+     "n_spikes": 17,
+     "start": 1.02
+    },
+    "350": {
+     "sweep": 47,
+     "n_spikes": 22,
+     "start": 1.02
+    },
+    "370": {
+     "sweep": 48,
+     "n_spikes": 24,
+     "start": 1.02
+    },
+    "390": {
+     "sweep": 49,
+     "n_spikes": 29,
+     "start": 1.02
+    },
+    "240": {
+     "sweep": 50,
+     "n_spikes": 0,
+     "start": 1.02
+    },
+    "260": {
+     "sweep": 52,
+     "n_spikes": 0,
+     "start": 1.02
+    },
+    "280": {
+     "sweep": 54,
+     "n_spikes": 0,
+     "start": 1.02
+    },
+    "300": {
+     "sweep": 57,
+     "n_spikes": 0,
+     "start": 1.02
+    },
+    "320": {
+     "sweep": 59,
+     "n_spikes": 1,
+     "start": 1.02
+    }
+   },
+   "n_supra": 9
+  },
+  {
+   "specimen_id": 326734770,
+   "line": "Htr3a-Cre_NO152",
+   "dendrite": "aspiny",
+   "area": "VISp2/3",
+   "layer": "2/3",
+   "erwkf": 491198193,
+   "sweeps": {
+    "-110": {
+     "sweep": 48,
+     "n_spikes": 0,
+     "start": 1.02
+    },
+    "-90": {
+     "sweep": 49,
+     "n_spikes": 0,
+     "start": 1.02
+    },
+    "-70": {
+     "sweep": 50,
+     "n_spikes": 0,
+     "start": 1.02
+    },
+    "-50": {
+     "sweep": 51,
+     "n_spikes": 0,
+     "start": 1.02
+    },
+    "-30": {
+     "sweep": 52,
+     "n_spikes": 0,
+     "start": 1.02
+    },
+    "-10": {
+     "sweep": 53,
+     "n_spikes": 0,
+     "start": 1.02
+    },
+    "10": {
+     "sweep": 54,
+     "n_spikes": 0,
+     "start": 1.02
+    },
+    "30": {
+     "sweep": 55,
+     "n_spikes": 0,
+     "start": 1.02
+    },
+    "50": {
+     "sweep": 56,
+     "n_spikes": 0,
+     "start": 1.02
+    },
+    "70": {
+     "sweep": 57,
+     "n_spikes": 0,
+     "start": 1.02
+    },
+    "90": {
+     "sweep": 58,
+     "n_spikes": 0,
+     "start": 1.02
+    },
+    "110": {
+     "sweep": 59,
+     "n_spikes": 7,
+     "start": 1.02
+    },
+    "130": {
+     "sweep": 60,
+     "n_spikes": 15,
+     "start": 1.02
+    },
+    "150": {
+     "sweep": 61,
+     "n_spikes": 19,
+     "start": 1.02
+    },
+    "170": {
+     "sweep": 62,
+     "n_spikes": 23,
+     "start": 1.02
+    },
+    "190": {
+     "sweep": 63,
+     "n_spikes": 27,
+     "start": 1.02
+    },
+    "210": {
+     "sweep": 64,
+     "n_spikes": 31,
+     "start": 1.02
+    },
+    "230": {
+     "sweep": 65,
+     "n_spikes": 34,
+     "start": 1.02
+    },
+    "250": {
+     "sweep": 66,
+     "n_spikes": 36,
+     "start": 1.02
+    },
+    "100": {
+     "sweep": 67,
+     "n_spikes": 2,
+     "start": 1.02
+    }
+   },
+   "n_supra": 9
+  },
+  {
+   "specimen_id": 326737743,
+   "line": "Htr3a-Cre_NO152",
+   "dendrite": "aspiny",
+   "area": "VISp5",
+   "layer": "5",
+   "erwkf": 664826677,
+   "sweeps": {
+    "-110": {
+     "sweep": 20,
+     "n_spikes": 0,
+     "start": 1.02
+    },
+    "-90": {
+     "sweep": 21,
+     "n_spikes": 0,
+     "start": 1.02
+    },
+    "-70": {
+     "sweep": 22,
+     "n_spikes": 0,
+     "start": 1.02
+    },
+    "-50": {
+     "sweep": 23,
+     "n_spikes": 0,
+     "start": 1.02
+    },
+    "-10": {
+     "sweep": 25,
+     "n_spikes": 0,
+     "start": 1.02
+    },
+    "10": {
+     "sweep": 26,
+     "n_spikes": 0,
+     "start": 1.02
+    },
+    "30": {
+     "sweep": 27,
+     "n_spikes": 0,
+     "start": 1.02
+    },
+    "50": {
+     "sweep": 28,
+     "n_spikes": 0,
+     "start": 1.02
+    },
+    "70": {
+     "sweep": 29,
+     "n_spikes": 0,
+     "start": 1.02
+    },
+    "90": {
+     "sweep": 30,
+     "n_spikes": 0,
+     "start": 1.02
+    },
+    "110": {
+     "sweep": 31,
+     "n_spikes": 0,
+     "start": 1.02
+    },
+    "130": {
+     "sweep": 32,
+     "n_spikes": 0,
+     "start": 1.02
+    },
+    "150": {
+     "sweep": 33,
+     "n_spikes": 0,
+     "start": 1.02
+    },
+    "170": {
+     "sweep": 34,
+     "n_spikes": 0,
+     "start": 1.02
+    },
+    "190": {
+     "sweep": 35,
+     "n_spikes": 0,
+     "start": 1.02
+    },
+    "210": {
+     "sweep": 36,
+     "n_spikes": 0,
+     "start": 1.02
+    },
+    "230": {
+     "sweep": 37,
+     "n_spikes": 0,
+     "start": 1.02
+    },
+    "250": {
+     "sweep": 38,
+     "n_spikes": 1,
+     "start": 1.02
+    },
+    "270": {
+     "sweep": 39,
+     "n_spikes": 1,
+     "start": 1.02
+    },
+    "290": {
+     "sweep": 40,
+     "n_spikes": 3,
+     "start": 1.02
+    },
+    "310": {
+     "sweep": 41,
+     "n_spikes": 2,
+     "start": 1.02
+    },
+    "330": {
+     "sweep": 42,
+     "n_spikes": 4,
+     "start": 1.02
+    },
+    "350": {
+     "sweep": 43,
+     "n_spikes": 10,
+     "start": 1.02
+    },
+    "240": {
+     "sweep": 46,
+     "n_spikes": 1,
+     "start": 1.02
+    }
+   },
+   "n_supra": 8
+  }
+ ],
+ "resample": "causal"
+}
