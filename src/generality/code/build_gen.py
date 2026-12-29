@@ -43,8 +43,8 @@ through exactly the protocol of notebook 5: six models and five seeds plus ARX a
 Holm corrected tests, the trust gate, noisy input fine tuning and the horizon benchmark on three seeds, and the
 verification protocol. Its Allen results replace those of notebooks 2 and 3 in the summary across data sets.
 
-How to run on Kaggle: GPU on (T4 x2), Internet off. Attach the `spike-eswa-allen-causal` dataset (required; the old
-`spike-eswa-allen` is refused). Optional: the outputs of notebooks 1 to 5 (for the summary), and an earlier version of
+How to run on Kaggle: GPU on (T4 x2), Internet off. Attach the causal Allen dataset (required; the old
+zero phase version is refused). Optional: the outputs of notebooks 1 to 5 (for the summary), and an earlier version of
 this notebook (to resume). Run once with `SMOKE = True`, then set `SMOKE = False` and use Save Version, Save & Run All
 (about 6 to 7 h). Everything lands in `/kaggle/working/gen_allen`, and the last cell zips it.
 ''')
@@ -63,7 +63,7 @@ plus ARX and persistence, one step accuracy with Holm corrected tests, the trust
 horizon benchmark on three seeds, and the verification protocol. The last section puts every attached data set
 side by side.
 
-How to run on Kaggle: GPU on (T4 x2), Internet off. Attach the `spike-eswa-m1` dataset (required). Optional: the
+How to run on Kaggle: GPU on (T4 x2), Internet off. Attach the motor cortex dataset (required). Optional: the
 outputs of notebooks 1 to 4 (for the summary), and an earlier version of this notebook (to resume).
 Run once with `SMOKE = True`, then set `SMOKE = False` and use Save Version, Save & Run All (about 6 to 7 h).
 Everything lands in `/kaggle/working/gen_m1`, and the last cell zips it.
@@ -100,7 +100,7 @@ print('data set:', D, '| mode:', 'smoke' if SMOKE else 'full', '| output:', OUT)
 DDIR = None
 if D == 'm1':
     hits = sorted(glob.glob(f'{INPUT}/**/m1_sweeps.npz', recursive=True))
-    assert hits, 'attach the spike-eswa-m1 dataset (m1_sweeps.npz and m1_meta.json)'
+    assert hits, 'attach the motor cortex dataset (m1_sweeps.npz and m1_meta.json)'
     DDIR = os.path.dirname(hits[0])
     assert os.path.exists(f'{DDIR}/m1_meta.json'), 'm1_meta.json missing next to m1_sweeps.npz'
     meta = json.load(open(f'{DDIR}/m1_meta.json'))
@@ -108,7 +108,7 @@ if D == 'm1':
 if D == 'allen':
     hits = [os.path.dirname(f) for f in sorted(glob.glob(f'{INPUT}/**/allen_meta.json', recursive=True))]
     hits = [h for h in hits if json.load(open(f'{h}/allen_meta.json')).get('resample') == 'causal' and os.path.exists(f'{h}/allen_sweeps.npz')]
-    assert hits, 'attach the spike-eswa-allen-causal dataset (the old spike-eswa-allen was resampled with a zero phase filter)'
+    assert hits, 'attach the causal Allen dataset (the old Allen dataset was resampled with a zero phase filter)'
     DDIR = hits[0]
     meta = json.load(open(f'{DDIR}/allen_meta.json'))
     print('Allen sweeps (causal):', DDIR, '|', len(meta['traces']), 'sweeps from', len(meta['cells']), 'cells')

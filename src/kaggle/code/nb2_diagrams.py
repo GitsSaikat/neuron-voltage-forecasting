@@ -1,5 +1,5 @@
 def draw_workflow(syn_trace, real_trace, save_fig):
-    """Workflow of the self verifying reconstruction system, drawn with plain shapes (no icon files)."""
+    """Workflow of the forecasting networks, trust gate and pre-use checks, drawn with plain shapes (no icon files)."""
     W, H, UX, UY = 7.0, 5.2, 100, 74
     fig = plt.figure(figsize=(W, H))
     bg = fig.add_axes([0, 0, 1, 1]); bg.set_xlim(0, UX); bg.set_ylim(0, UY); bg.axis('off')
@@ -58,7 +58,7 @@ def draw_workflow(syn_trace, real_trace, save_fig):
     note(xs[1] + w1 / 2, y1 + 6.6, 'Every test current is\nunseen in training; real\ncells split the same way',
          ha='center', va='top')
 
-    panel(xs[2], y1, w1, h1, 'C', 'Reconstruction engine')
+    panel(xs[2], y1, w1, h1, 'C', 'Forecasting engine')
     for k in range(4):
         mini_cube(xs[2] + 2.4 + k * 4.7, y1 + 10.6, 2.4, BLUE if k < 3 else SKY)
         if k < 3:
@@ -115,7 +115,7 @@ def draw_workflow(syn_trace, real_trace, save_fig):
     trace(xs[1] + 2.0, y3 + 9.0, w1 - 4.0, 5.0, real_trace, NAVY, lw=0.55)
     trace(xs[1] + 2.0, y3 + 10.0, w1 - 4.0, 5.0, real_trace, ORANGE, lw=0.5, ls=(0, (2, 1.2)))
     note(xs[1] + 2.0, y3 + 16.0, 'recorded', fontsize=4.8, color=NAVY)
-    note(xs[1] + w1 - 2.0, y3 + 16.0, 'reconstructed', fontsize=4.8, color=ORANGE, ha='right')
+    note(xs[1] + w1 - 2.0, y3 + 16.0, 'one-step forecast', fontsize=4.8, color=ORANGE, ha='right')
     note(xs[1] + w1 / 2, y3 + 6.0, 'Same engine and gate on\nAllen Cell Types patch\nclamp sweeps', ha='center', va='top')
 
     panel(xs[2], y3, w1, h3, 'G', 'Design guidelines')

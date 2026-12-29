@@ -6,16 +6,16 @@ md = lambda s: cells.append(('markdown', s.strip('\n')))
 code = lambda s: cells.append(('code', s.strip('\n')))
 
 md('''
-# Notebook 2: framing experiments
+# Notebook 2: trust gate, pre-use checks and design guidelines
 
-Experiments for the ESWA framing: a self verifying reconstruction system made of a recurrent engine, a trust gate
-that flags samples the engine cannot vouch for, an offline verification protocol, and design guidelines.
+Experiments on using one step voltage forecasts to screen recordings: a recurrent engine, a trust gate that flags
+samples the engine cannot vouch for, pass or fail checks before use, and design guidelines.
 
 Covers the workflow and architecture diagrams, the trust gate on simulated data (six artifact types, four sizes,
 four baseline detectors), an end to end system test, real recordings from the Allen Cell Types Database,
 ablations behind the guidelines, measured deployment cost and the pass or fail protocol.
 
-How to run on Kaggle: attach the `spike-eswa-allen` dataset, GPU on (T4 x2 or P100). Internet is not needed.
+How to run on Kaggle: attach the Allen dataset (`allen_sweeps.npz` and `allen_meta.json`), GPU on (T4 x2 or P100). Internet is not needed.
 Optional: attach the output of notebook 1 so its synthetic models are reused, or an earlier version of this notebook to resume.
 Run once with `SMOKE = True`, then set `SMOKE = False` and use Save Version, Save & Run All.
 Everything lands in `/kaggle/working/nb2`, and the last cell zips it.
@@ -48,9 +48,9 @@ print('python', platform.python_version(), '| torch', torch.__version__, '| nump
 print('gpus:', [torch.cuda.get_device_name(i) for i in range(n_gpus)] or 'none, using cpu')
 print('mode:', 'smoke' if SMOKE else 'full', '| output:', OUT)
 
-# required input: the Allen sweeps (dataset spike-eswa-allen)
+# required input: the Allen sweeps (allen_sweeps.npz and allen_meta.json)
 hits = sorted(glob.glob(f'{INPUT}/**/allen_sweeps.npz', recursive=True))
-assert hits, 'attach the spike-eswa-allen dataset (allen_sweeps.npz and allen_meta.json)'
+assert hits, 'attach the Allen dataset (allen_sweeps.npz and allen_meta.json)'
 ALLEN = os.path.dirname(hits[0])
 assert os.path.exists(f'{ALLEN}/allen_meta.json'), 'allen_meta.json must sit next to allen_sweeps.npz'
 npz, META = np.load(f'{ALLEN}/allen_sweeps.npz'), json.load(open(f'{ALLEN}/allen_meta.json'))
@@ -102,7 +102,7 @@ CFG_ABL = dict(epochs=80, patience=15, stride=2, stride_val=4)
 ABL = dict(L=[10, 25, 100], hidden=[32, 64, 128], layers=[1, 3], n_cur=[2, 3, 4])
 CFG_GATE = dict(repeats=4, dose_repeats=2, scales=[0.25, 0.5, 1.0, 1.5], w=10, stride=2, if_fit=50000)
 HORIZON = 10  # samples ahead for the second gate score (1 ms)
-# pass marks of the protocol, for the intended use: one step reconstruction plus a gate (closed loop is reported, not required)
+# pass marks of the protocol, for the intended use: one step forecasting plus a gate (closed loop is reported, not required)
 VERIFY = dict(arx_ratio=0.5, out_in_ratio=2.0, gate_margin=0.1, alarm_ratio=2.0, channels=1.0)
 PER_GPU = 2  # worker processes per GPU
 if SMOKE:
@@ -312,7 +312,7 @@ rows = [
                  f"gate AUROC >= best classic detector + {VERIFY['gate_margin']:g}, false alarms inside the range <= {VERIFY['alarm_ratio']:g} alpha, "
                  f"at least {VERIFY['channels']:g} channel at 10 kHz; closed loop reported only"),
 ]
-save_table(pd.DataFrame(rows), 'table01_system', 'Components of the self verifying reconstruction system and their settings')
+save_table(pd.DataFrame(rows), 'table01_system', 'Components of the forecasting and screening workflow and their settings')
 ''')
 
 md('## 2. Training: Allen models, synthetic models for the gate, ablations')
@@ -551,7 +551,7 @@ if GS:
     save_fig(fig, 'fig08_gate_delay')
 ''')
 
-md('## 4. End to end system test: reconstruct, then accept or flag')
+md('## 4. End to end system test: forecast, then accept or flag')
 code(r'''
 def e2e(G, data, cfg, label):
     eng = [r for r in G.get(ENG, []) if r['job'].get('save')]
@@ -584,7 +584,7 @@ E2A, ctx_a = e2e(GA, data_a, CFG_GATE_A, 'Allen')
 E2 = pd.concat([E2S, E2A], ignore_index=True)
 if len(E2):
     save_table(E2.round(4), 'table08_system_test',
-               'End to end test: two random artifacts per held out trace; reconstruction error (mV, against the clean trace) where the gate accepts or flags')
+               'End to end test: two random artifacts per held out trace; forecast error (mV, against the clean trace) where the gate accepts or flags')
 ''')
 
 code(r'''
@@ -606,7 +606,7 @@ if ctx_s is not None:
             ax.axvspan(i * S.DT, j * S.DT, color=shade(GREY, 0.7), lw=0, label='injected artifact' if n == 0 and ax is axes[1] else None)
     axes[0].plot(tt, Vo, color=GREY, lw=0.7, label='observed')
     axes[0].plot(tt, t['V'], color=NAVY, lw=0.7, label='clean')
-    axes[0].plot(tt[S.L:], Z['e2e_p'][k], color=ORANGE, lw=0.7, ls='--', label=f'{ENG} reconstruction')
+    axes[0].plot(tt[S.L:], Z['e2e_p'][k], color=ORANGE, lw=0.7, ls='--', label=f'{ENG} forecast')
     for kind, i, j in T.events(lab):
         axes[0].text(i * S.DT, axes[0].get_ylim()[1], KIND_NAME[kind], fontsize=5.5, color=RUST, va='top')
     axes[1].plot(tt, sc, color=NAVY, lw=0.6, label='gate score')
@@ -684,7 +684,7 @@ for m in ALL:
         g = per_seed(t, col).iloc[0]
         row[lab] = pm(g['mean'], g['std'], dd)
     rows.append(row)
-save_table(pd.DataFrame(rows), 'table10_allen_one_step', 'One step reconstruction of recorded cells on held out sweeps (mean ± SD over seeds)')
+save_table(pd.DataFrame(rows), 'table10_allen_one_step', 'One step forecasts of recorded cells on held out sweeps (mean ± SD over seeds)')
 
 held_a = OA[OA.split.isin(TESTSETS)]
 BEST_A = held_a[held_a.model.isin(S.MODELS)].groupby('model').rmse.mean().idxmin()
@@ -742,7 +742,7 @@ if show and run0:
         ar.set_ylabel('error\n(mV)', rotation=0, ha='right', va='center', fontsize=6)
     axes[0].legend(ncol=2, fontsize=5.5, loc='upper right'); axes[1].legend(ncol=2, fontsize=5.5, loc='lower right')
     axes[-1].set_xlabel('Time from onset (ms)')
-    axes[0].set_title(f'One step reconstruction of held out sweeps and its error ({name(BEST_A)}, seed 0)')
+    axes[0].set_title(f'One step forecast of held out sweeps and its error ({name(BEST_A)}, seed 0)')
     save_fig(fig, 'fig12_allen_one_step')
 
     fig, axes = plt.subplots(len(pick), 1, figsize=(7.0, 1.3 * len(pick) + 0.4), sharex=True)
@@ -755,7 +755,7 @@ if show and run0:
         ax.set_ylabel(f"{t['phenotype']}\n{t['amp']} pA", rotation=0, ha='right', va='center')
     np.atleast_1d(axes)[0].legend(ncol=3, fontsize=5.5, loc='upper right')
     np.atleast_1d(axes)[-1].set_xlabel('Time from onset (ms)')
-    np.atleast_1d(axes)[0].set_title(f'Closed loop reconstruction of held out sweeps ({name(BEST_A)}, seed 0)')
+    np.atleast_1d(axes)[0].set_title(f'Closed loop forecast of held out sweeps ({name(BEST_A)}, seed 0)')
     save_fig(fig, 'fig13_allen_closed_loop')
 
 pc = held_a.groupby(['model', 'phenotype']).rmse.mean().unstack(0)
@@ -982,7 +982,7 @@ def protocol(O, C, G, label):
     return rows
 
 PROT = pd.DataFrame(protocol(OS_, CS_, GS, 'simulated') + protocol(OA, CA, GA, 'Allen'))
-save_table(PROT, 'table16_verification', 'Offline verification protocol for one step reconstruction with a trust gate; values are means over seeds and held out traces; closed loop is reported, not required')
+save_table(PROT, 'table16_verification', 'Offline verification protocol for one step forecasting with a trust gate; values are means over seeds and held out traces; closed loop is reported, not required')
 
 checks = [c for c in PROT.columns if c not in ('data', 'model', 'passed')]
 fig, ax = plt.subplots(figsize=(7.0, 0.32 * len(PROT) + 1.0))

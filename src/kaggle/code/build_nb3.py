@@ -19,7 +19,7 @@ the predictions of every model, the baselines included, when they must look furt
 3. The same on the Allen recordings, then significance tests and a claims check.
 
 How to run on Kaggle: GPU on (T4 x2 or P100), Internet off. Attach the outputs of notebook 1 (required) and
-notebook 2 plus the `spike-eswa-allen` dataset (for the Allen part). Nothing is retrained from scratch.
+notebook 2 plus the Allen dataset (for the Allen part). Nothing is retrained from scratch.
 Run once with `SMOKE = True`, then set `SMOKE = False` and use Save Version, Save & Run All.
 Everything lands in `/kaggle/working/nb3`, and the last cell zips it.
 ''')
@@ -617,7 +617,7 @@ if HAVE_ALLEN and len(HA):
             ax.set_xlabel('Time from onset (ms)')
         save_fig(fig, 'fig10_allen_closed_loop_before_after')
 else:
-    print('Allen part skipped: attach the notebook 2 output and the spike-eswa-allen dataset')
+    print('Allen part skipped: attach the notebook 2 output and the Allen dataset')
 ''')
 
 md('## 6. Paired view and claims check')

@@ -6,9 +6,9 @@ md = lambda s: cells.append(('markdown', s.strip('\n')))
 code = lambda s: cells.append(('code', s.strip('\n')))
 
 md('''
-# Notebook 1: corrective measures
+# Notebook 1: Izhikevich benchmark
 
-Reruns the core experiments of the spike reconstruction paper with the fixes the review asked for: held out currents,
+Core one step forecasting experiments on the Izhikevich simulator: held out currents,
 five seeds, simple baselines, the Stabilized RNN of Algorithm 1, closed loop checks against the simulator, noise sweeps
 for every model, a corrected gate read out, measured efficiency and significance tests.
 
@@ -393,7 +393,7 @@ for ax, t in zip(axes, ex):
     ax.plot(t_ms[S.L:], pred, color=COL[BEST], lw=0.7, ls='--', label=f'{name(BEST)} one step')
     ax.set_ylabel(t['phenotype'], rotation=0, ha='right', va='center', fontweight='bold')
 axes[0].legend(ncol=2, loc='upper right'); axes[-1].set_xlabel('Time (ms)')
-axes[0].set_title(f'One step reconstruction at the held out current I = 11 ({name(BEST)}, seed 0)')
+axes[0].set_title(f'One step forecast at the held out current I = 11 ({name(BEST)}, seed 0)')
 save_fig(fig, 'fig05_one_step_examples')
 
 fig, ax = plt.subplots(figsize=(4.4, 2.6))
@@ -429,7 +429,7 @@ t = at10.groupby(['phenotype', 'model'])['isi_pred'].mean().unstack().reindex(co
 t.columns = [f'{name(m)} ISI (ms)' for m in t.columns]
 t.insert(0, 'simulator ISI (ms)', at10.groupby('phenotype')['isi_true'].first())
 t = t.reindex(list(S.PHENOTYPES)).round(2).reset_index()
-save_table(t, 'table10_period_check', 'Mean interspike interval at I = 10 after the warm up: simulator against closed loop models (the manuscript reported 4.30 ms for RS)')
+save_table(t, 'table10_period_check', 'Mean interspike interval at I = 10 after the warm up: simulator against closed loop models')
 
 inv = []
 for m, g in hcl.groupby('model'):
@@ -568,7 +568,7 @@ t = pd.DataFrame({'input noise RMSE': g['rmse_input'].mean().round(2),
                   'spike Gamma': g['gamma'].apply(lambda s: pm(s.mean(), s.std(), 3)),
                   'jitter (ms)': g['jitter'].apply(lambda s: pm(s.mean(), s.std(), 3))}).reset_index()
 t['model'] = t['model'].map(name)
-save_table(t, 'table13_noise_trained', 'Models trained on noisy traces (the manuscript protocol), scored against the clean signal')
+save_table(t, 'table13_noise_trained', 'Models trained on noisy traces, scored against the clean signal')
 
 fig, axes = plt.subplots(1, 2, figsize=(7.0, 2.6))
 for m in NOISE_MODELS:
@@ -731,7 +731,7 @@ ax.set_title('Accuracy against cost')
 save_fig(fig, 'fig16_accuracy_vs_latency')
 ''')
 
-md('## 9. Manuscript claims against these results')
+md('## 9. Earlier claims against these results')
 code(r'''
 def cell(m, s, d=3):
     return pm(m, s, d)
@@ -760,7 +760,7 @@ rows = [
          result='closed loop Gamma on held out currents: ' + '; '.join(f'{name(m)} {v:.2f}' for m, v in hcl.groupby('model')['gamma'].mean().items() if m in S.MODELS),
          where='table08, table09'),
 ]
-save_table(pd.DataFrame(rows), 'table17_claims_check', 'Claims in the submitted manuscript set against the rerun')
+save_table(pd.DataFrame(rows), 'table17_claims_check', 'Claims from an earlier draft set against these results')
 ''')
 
 md('## 10. Save everything')

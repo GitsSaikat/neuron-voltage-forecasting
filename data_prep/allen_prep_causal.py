@@ -1,7 +1,7 @@
 """Rebuild the Allen Kaggle dataset without the zero phase filter.
 
 Usage: python allen_prep_causal.py OLD_META NWB_DIR OUT_DIR
-Same cells, sweeps, splits and window as spike-eswa-allen (100 ms before onset to 1,150 ms after, 10 kHz), but each
+Same cells, sweeps, splits and window as the first Allen dataset (100 ms before onset to 1,150 ms after, 10 kHz), but each
 0.1 ms tick takes the latest raw sample at or before it. allen_prep.py used scipy decimate with zero_phase=True,
 whose FIR filter reaches about 1.2 ms into the future, so earlier samples carried part of the upcoming spike.
 """

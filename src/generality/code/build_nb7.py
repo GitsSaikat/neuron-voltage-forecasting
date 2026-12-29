@@ -24,7 +24,7 @@ Scoring is the horizon benchmark of notebook 3, limited to 0.1 to 5 ms. Single m
 horizon runs, so every comparison uses the same traces and code.
 
 How to run on Kaggle: GPU on (T4 x2), Internet off. Attach the outputs of notebooks 1 and 3 (Izhikevich), 4 (AdEx),
-5 (motor cortex) and 6 (Allen, causal), plus the `spike-eswa-m1` and `spike-eswa-allen-causal` datasets. Any data set
+5 (motor cortex) and 6 (Allen, causal), plus the motor cortex and causal Allen datasets. Any data set
 whose inputs are missing is skipped. Run once with `SMOKE = True`, then set `SMOKE = False` and use Save Version,
 Save & Run All (about 4 h). Everything lands in `/kaggle/working/nb7`, and the last cell zips it.
 ''')

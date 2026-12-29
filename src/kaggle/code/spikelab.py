@@ -1,4 +1,4 @@
-"""Shared code for the spike reconstruction notebooks: simulation, data, models, training, evaluation."""
+"""Shared code for the voltage forecasting notebooks: simulation, data, models, training, evaluation."""
 import os, sys, json, time, glob, subprocess
 import numpy as np
 import torch
